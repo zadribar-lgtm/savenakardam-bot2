@@ -1122,18 +1122,10 @@
   "https://www.zoomg.ir/cinema-news/420752-crime-101-prime-video-success/",
   "https://www.zoomg.ir/game-news/420751-no-mans-sky-android-port/",
   "https://www.zoomg.ir/game-news/420753-cancelled-doom-4-details-revealed/",
-  "https://www.zoomg.ir/cinema-news/420754-blade-runner-2099-scores/"
+  "https://www.zoomg.ir/cinema-news/420754-blade-runner-2099-scores/",
+  "https://www.zoomg.ir/cinema-news/420755-avengers-doomsday-drone-show-tease/"
  ],
  "pending": {
-  "53d1a604": {
-   "text": "🎮 انویدیا عرضه کارت‌های گرافیک گیمینگ را تا ۳۰ درصد کاهش داد\n\nانویدیا تخصیص پردازنده‌های گرافیکی گیمینگ به شرکای تجاری را در سه‌ماهه پایانی بین ۲۰ تا ۳۰ درصد کاهش داده است.\n\n🔗 منبع: https://www.zoomg.ir/hardware-news/420648-nvidia-cuts-gaming-gpu-supply/",
-   "item": {
-    "title": "انویدیا عرضه کارت‌های گرافیک گیمینگ را تا ۳۰ درصد کاهش داد",
-    "summary": "انویدیا تخصیص پردازنده‌های گرافیکی گیمینگ به شرکای تجاری را در سه‌ماهه پایانی بین ۲۰ تا ۳۰ درصد کاهش داده است.",
-    "link": "https://www.zoomg.ir/hardware-news/420648-nvidia-cuts-gaming-gpu-supply/"
-   },
-   "ts": 1795648225
-  },
   "8a9bf541": {
    "text": "🎮 تریلر داستانی Rayman Legends Retold روایت کاملا جدیدی را معرفی کرد\n\nیوبی‌سافت با انتشار تریلری جدید، از روایت داستانی و سینماتیک‌های کاملا صداگذاری‌شده برای Rayman Legends Retold رونمایی کرد.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420649-rayman-legends-retold-story-trailer/",
    "item": {
@@ -2690,6 +2682,15 @@
     "link": "https://www.zoomg.ir/cinema-news/420754-blade-runner-2099-scores/"
    },
    "ts": 1795902958
+  },
+  "a520fa15": {
+   "text": "🎮 رویارویی ثور و دکتر دووم در آسمان کره به تصویر کشیده شد\n\nمارول در جریان یک نمایش پهپادی در کره، رویارویی بزرگ ثور و دکتر دووم را بازسازی کرد.\n\n🔗 منبع: https://www.zoomg.ir/cinema-news/420755-avengers-doomsday-drone-show-tease/",
+   "item": {
+    "title": "رویارویی ثور و دکتر دووم در آسمان کره به تصویر کشیده شد",
+    "summary": "مارول در جریان یک نمایش پهپادی در کره، رویارویی بزرگ ثور و دکتر دووم را بازسازی کرد.",
+    "link": "https://www.zoomg.ir/cinema-news/420755-avengers-doomsday-drone-show-tease/"
+   },
+   "ts": 1795907664
   }
  }
 }
