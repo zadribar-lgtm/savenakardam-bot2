@@ -1120,7 +1120,8 @@
   "https://www.zoomg.ir/cinema-news/420748-saeed-roustaee-accident-theft-denial/",
   "https://www.zoomg.ir/cinema-news/420750-new-harry-potter-book-2027/",
   "https://www.zoomg.ir/cinema-news/420752-crime-101-prime-video-success/",
-  "https://www.zoomg.ir/game-news/420751-no-mans-sky-android-port/"
+  "https://www.zoomg.ir/game-news/420751-no-mans-sky-android-port/",
+  "https://www.zoomg.ir/game-news/420753-cancelled-doom-4-details-revealed/"
  ],
  "pending": {
   "290dbf9c": {
@@ -2697,6 +2698,15 @@
     "link": "https://www.zoomg.ir/game-news/420751-no-mans-sky-android-port/"
    },
    "ts": 1795897574
+  },
+  "bfa25395": {
+   "text": "🎮 چگونه بازی لغوشده‌ی DOOM 4 قربانی نام بزرگش شد؟\n\nتوسعه‌دهنده سابق استودیو اید سافتور فاش کرد که نسخه لغوشده Doom 4 بازی سرگرم‌کننده‌ای بود اما با هویت اصلی مجموعه همخوانی نداشت.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420753-cancelled-doom-4-details-revealed/",
+   "item": {
+    "title": "چگونه بازی لغوشده‌ی DOOM 4 قربانی نام بزرگش شد؟",
+    "summary": "توسعه‌دهنده سابق استودیو اید سافتور فاش کرد که نسخه لغوشده Doom 4 بازی سرگرم‌کننده‌ای بود اما با هویت اصلی مجموعه همخوانی نداشت.",
+    "link": "https://www.zoomg.ir/game-news/420753-cancelled-doom-4-details-revealed/"
+   },
+   "ts": 1795900428
   }
  }
 }
