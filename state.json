@@ -1121,27 +1121,10 @@
   "https://www.zoomg.ir/cinema-news/420750-new-harry-potter-book-2027/",
   "https://www.zoomg.ir/cinema-news/420752-crime-101-prime-video-success/",
   "https://www.zoomg.ir/game-news/420751-no-mans-sky-android-port/",
-  "https://www.zoomg.ir/game-news/420753-cancelled-doom-4-details-revealed/"
+  "https://www.zoomg.ir/game-news/420753-cancelled-doom-4-details-revealed/",
+  "https://www.zoomg.ir/cinema-news/420754-blade-runner-2099-scores/"
  ],
  "pending": {
-  "290dbf9c": {
-   "text": "🎮 تاریخ پخش فصل سوم سریال The Pitt اعلام شد\n\nشبکه‌ی اچ‌بی‌او مکس تاریخ پخش فصل سوم سریال پزشکی و درام The Pitt را به‌طور رسمی اعلام کرد.\n\n🔗 منبع: https://www.zoomg.ir/cinema-news/420646-pitt-season-3-release-date/",
-   "item": {
-    "title": "تاریخ پخش فصل سوم سریال The Pitt اعلام شد",
-    "summary": "شبکه‌ی اچ‌بی‌او مکس تاریخ پخش فصل سوم سریال پزشکی و درام The Pitt را به‌طور رسمی اعلام کرد.",
-    "link": "https://www.zoomg.ir/cinema-news/420646-pitt-season-3-release-date/"
-   },
-   "ts": 1795641700
-  },
-  "7b95e1fa": {
-   "text": "🎮 مدت‌زمان فیلم جومانجی ۳ اعلام شد؛ طولانی‌ترین قسمت مجموعه\n\nمدت‌زمان نهایی فیلم Jumanji: Open World چیزی حدود ۲ ساعت و ۶ دقیقه خواهد بود.\n\n🔗 منبع: https://www.zoomg.ir/cinema-news/420645-jumanji-open-world-runtime-revealed/",
-   "item": {
-    "title": "مدت‌زمان فیلم جومانجی ۳ اعلام شد؛ طولانی‌ترین قسمت مجموعه",
-    "summary": "مدت‌زمان نهایی فیلم Jumanji: Open World چیزی حدود ۲ ساعت و ۶ دقیقه خواهد بود.",
-    "link": "https://www.zoomg.ir/cinema-news/420645-jumanji-open-world-runtime-revealed/"
-   },
-   "ts": 1795641702
-  },
   "67d1ec9c": {
    "text": "🎮 کوین فایگی پایان‌بندی فیلم Avengers: Doomsday را لو داد\n\nکوین فایگی با تأیید شکل‌گیری یک سیاره واحد در فیلم Avengers: Secret Wars، عملا پایان‌بندی اونجرز دوومزدی را برای مخاطبان فاش کرد.\n\n🔗 منبع: https://www.zoomg.ir/cinema-news/420647-avengers-secret-wars-battleworld-spoilers/",
    "item": {
@@ -2707,6 +2690,15 @@
     "link": "https://www.zoomg.ir/game-news/420753-cancelled-doom-4-details-revealed/"
    },
    "ts": 1795900428
+  },
+  "ad7edc24": {
+   "text": "🎮 نمره‌های سریال Blade Runner 2099 از سایت‌های معتبر دنیا\n\nدر این مطلب نگاهی خواهیم داشت به نمره‌های سریال Blade Runner 2099 از سایت‌های معتبر دنیا.\n\n🔗 منبع: https://www.zoomg.ir/cinema-news/420754-blade-runner-2099-scores/",
+   "item": {
+    "title": "نمره‌های سریال Blade Runner 2099 از سایت‌های معتبر دنیا",
+    "summary": "در این مطلب نگاهی خواهیم داشت به نمره‌های سریال Blade Runner 2099 از سایت‌های معتبر دنیا.",
+    "link": "https://www.zoomg.ir/cinema-news/420754-blade-runner-2099-scores/"
+   },
+   "ts": 1795902958
   }
  }
 }
