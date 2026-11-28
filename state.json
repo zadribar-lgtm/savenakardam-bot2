@@ -1118,27 +1118,11 @@
   "https://vigiato.net/r/inside-mobile-game-review",
   "https://www.zoomg.ir/cinema-news/420749-free-fire-daybreak-cast-promo/",
   "https://www.zoomg.ir/cinema-news/420748-saeed-roustaee-accident-theft-denial/",
-  "https://www.zoomg.ir/cinema-news/420750-new-harry-potter-book-2027/"
+  "https://www.zoomg.ir/cinema-news/420750-new-harry-potter-book-2027/",
+  "https://www.zoomg.ir/cinema-news/420752-crime-101-prime-video-success/",
+  "https://www.zoomg.ir/game-news/420751-no-mans-sky-android-port/"
  ],
  "pending": {
-  "b2f96ce9": {
-   "text": "🎮 بیلد پلی استیشن ۵ بازی GTA 6 به‌طور کامل لو رفت\n\nنسخه کامل و رمزگشایی‌شده‌ی بازی GTA 6 مخصوص کنسول پلی استیشن ۵ در فضای مجازی فاش شد.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420644-gta-6-ps5-build-leaked/",
-   "item": {
-    "title": "بیلد پلی استیشن ۵ بازی GTA 6 به‌طور کامل لو رفت",
-    "summary": "نسخه کامل و رمزگشایی‌شده‌ی بازی GTA 6 مخصوص کنسول پلی استیشن ۵ در فضای مجازی فاش شد.",
-    "link": "https://www.zoomg.ir/game-news/420644-gta-6-ps5-build-leaked/"
-   },
-   "ts": 1795638259
-  },
-  "adca67c5": {
-   "text": "🎮 معرفی بازی موبایل Chants of Sennaar | وقتی زبان خودِ معماست\n\nChants of Sennaar با تبدیل رمزگشایی زبان‌های ناشناخته به هسته اصلی گیم‌پلی، تجربه‌ای معمایی و تأمل‌برانگیز را روی نمایشگر گوشی رقم می‌زند.\n\n🔗 منبع: https://www.zoomg.ir/game-articles/420633-chants-of-sennaar-mobile-game/",
-   "item": {
-    "title": "معرفی بازی موبایل Chants of Sennaar | وقتی زبان خودِ معماست",
-    "summary": "Chants of Sennaar با تبدیل رمزگشایی زبان‌های ناشناخته به هسته اصلی گیم‌پلی، تجربه‌ای معمایی و تأمل‌برانگیز را روی نمایشگر گوشی رقم می‌زند.",
-    "link": "https://www.zoomg.ir/game-articles/420633-chants-of-sennaar-mobile-game/"
-   },
-   "ts": 1795638261
-  },
   "290dbf9c": {
    "text": "🎮 تاریخ پخش فصل سوم سریال The Pitt اعلام شد\n\nشبکه‌ی اچ‌بی‌او مکس تاریخ پخش فصل سوم سریال پزشکی و درام The Pitt را به‌طور رسمی اعلام کرد.\n\n🔗 منبع: https://www.zoomg.ir/cinema-news/420646-pitt-season-3-release-date/",
    "item": {
@@ -2695,6 +2679,24 @@
     "link": "https://www.zoomg.ir/cinema-news/420750-new-harry-potter-book-2027/"
    },
    "ts": 1795894707
+  },
+  "23e27319": {
+   "text": "🎮 فیلم جنایی جدید کریس همسورث صدرنشین پرایم ویدیو در سال ۲۰۲۶ شد\n\nفیلم سینمایی Crime 101 با نقش‌آفرینی کریس همسورث پس از عملکرد ضعیف در گیشه، صدر جدول سالانه سرویس پرایم ویدیو را تصاحب کرد.\n\n🔗 منبع: https://www.zoomg.ir/cinema-news/420752-crime-101-prime-video-success/",
+   "item": {
+    "title": "فیلم جنایی جدید کریس همسورث صدرنشین پرایم ویدیو در سال ۲۰۲۶ شد",
+    "summary": "فیلم سینمایی Crime 101 با نقش‌آفرینی کریس همسورث پس از عملکرد ضعیف در گیشه، صدر جدول سالانه سرویس پرایم ویدیو را تصاحب کرد.",
+    "link": "https://www.zoomg.ir/cinema-news/420752-crime-101-prime-video-success/"
+   },
+   "ts": 1795897573
+  },
+  "389e1ad6": {
+   "text": "🎮 احتمال انتشار پورت اندروید No Man's Sky در هفته آینده\n\nپورت غیررسمی No Man's Sky برای سیستم‌عامل اندروید مراحل پایانی آزمایش را می‌گذراند و احتمالا اوایل هفته‌ی آینده در دسترس کاربران قرار می‌گیرد.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420751-no-mans-sky-android-port/",
+   "item": {
+    "title": "احتمال انتشار پورت اندروید No Man's Sky در هفته آینده",
+    "summary": "پورت غیررسمی No Man's Sky برای سیستم‌عامل اندروید مراحل پایانی آزمایش را می‌گذراند و احتمالا اوایل هفته‌ی آینده در دسترس کاربران قرار می‌گیرد.",
+    "link": "https://www.zoomg.ir/game-news/420751-no-mans-sky-android-port/"
+   },
+   "ts": 1795897574
   }
  }
 }
