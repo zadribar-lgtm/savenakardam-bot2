@@ -1117,36 +1117,10 @@
   "https://www.zoomg.ir/game-news/420747-gta-6-runs-on-bc250/",
   "https://vigiato.net/r/inside-mobile-game-review",
   "https://www.zoomg.ir/cinema-news/420749-free-fire-daybreak-cast-promo/",
-  "https://www.zoomg.ir/cinema-news/420748-saeed-roustaee-accident-theft-denial/"
+  "https://www.zoomg.ir/cinema-news/420748-saeed-roustaee-accident-theft-denial/",
+  "https://www.zoomg.ir/cinema-news/420750-new-harry-potter-book-2027/"
  ],
  "pending": {
-  "74ccb5f7": {
-   "text": "🎮 خالق Devil May Cry آماده است یک بازی دیوانه‌وار از Castlevania بسازد\n\nهیدکی کامیا، خالق نامدار بازی‌های ویدیویی از تمایل خود برای همکاری با کونامی جهت احیای مجموعه Castlevania خبر داد.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420643-hideki-kamiya-castlevania-sequel-pitch/",
-   "item": {
-    "title": "خالق Devil May Cry آماده است یک بازی دیوانه‌وار از Castlevania بسازد",
-    "summary": "هیدکی کامیا، خالق نامدار بازی‌های ویدیویی از تمایل خود برای همکاری با کونامی جهت احیای مجموعه Castlevania خبر داد.",
-    "link": "https://www.zoomg.ir/game-news/420643-hideki-kamiya-castlevania-sequel-pitch/"
-   },
-   "ts": 1795635155
-  },
-  "d64aa8aa": {
-   "text": "🎮 پوستر جدید فیلم Man of Tomorrow با محوریت نبرد لکس لوتر و سوپرمن\n\nپوستر اختصاصی فیلم سینمایی Man of Tomorrow برای رویداد سی‌سی‌ایکس‌پی ۲۶ نبرد مستقیم سوپرمن با زره جنگی لکس لوتر را به تصویر کشید.\n\n🔗 منبع: https://www.zoomg.ir/cinema-news/420642-man-of-tomorrow-ccxp-poster/",
-   "item": {
-    "title": "پوستر جدید فیلم Man of Tomorrow با محوریت نبرد لکس لوتر و سوپرمن",
-    "summary": "پوستر اختصاصی فیلم سینمایی Man of Tomorrow برای رویداد سی‌سی‌ایکس‌پی ۲۶ نبرد مستقیم سوپرمن با زره جنگی لکس لوتر را به تصویر کشید.",
-    "link": "https://www.zoomg.ir/cinema-news/420642-man-of-tomorrow-ccxp-poster/"
-   },
-   "ts": 1795635157
-  },
-  "c302308c": {
-   "text": "🎮 اثر GTA 6؛ چگونه یک بازی به پدیده‌ای اجتماعی و فرهنگی تبدیل شد؟\n\nاین اتفاق برای مجموعه GTA چندان بی‌سابقه نیست!\n\n🔗 منبع: https://vigiato.net/r/gta-6-effect-on-society-and-culture",
-   "item": {
-    "title": "اثر GTA 6؛ چگونه یک بازی به پدیده‌ای اجتماعی و فرهنگی تبدیل شد؟",
-    "summary": "این اتفاق برای مجموعه GTA چندان بی‌سابقه نیست!",
-    "link": "https://vigiato.net/r/gta-6-effect-on-society-and-culture"
-   },
-   "ts": 1795635158
-  },
   "b2f96ce9": {
    "text": "🎮 بیلد پلی استیشن ۵ بازی GTA 6 به‌طور کامل لو رفت\n\nنسخه کامل و رمزگشایی‌شده‌ی بازی GTA 6 مخصوص کنسول پلی استیشن ۵ در فضای مجازی فاش شد.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420644-gta-6-ps5-build-leaked/",
    "item": {
@@ -2712,6 +2686,15 @@
     "link": "https://www.zoomg.ir/cinema-news/420748-saeed-roustaee-accident-theft-denial/"
    },
    "ts": 1795891837
+  },
+  "2afcaf95": {
+   "text": "🎮 کتاب جدید هری پاتر رسما برای انتشار در سال ۲۰۲۷ تأیید شد\n\nکتاب جدید دنیای جادویی هری پاتر با ۳۲ صفحه دیده‌نشده در ژانویه ۲۰۲۷ به بازار عرضه می‌شود.\n\n🔗 منبع: https://www.zoomg.ir/cinema-news/420750-new-harry-potter-book-2027/",
+   "item": {
+    "title": "کتاب جدید هری پاتر رسما برای انتشار در سال ۲۰۲۷ تأیید شد",
+    "summary": "کتاب جدید دنیای جادویی هری پاتر با ۳۲ صفحه دیده‌نشده در ژانویه ۲۰۲۷ به بازار عرضه می‌شود.",
+    "link": "https://www.zoomg.ir/cinema-news/420750-new-harry-potter-book-2027/"
+   },
+   "ts": 1795894707
   }
  }
 }
