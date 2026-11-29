@@ -1149,7 +1149,10 @@
   "https://vigiato.net/r/%db%b6-%d8%a8%d8%a7%d8%b2%db%8c-%d8%aa%d8%b1%d8%b3%d9%86%d8%a7%da%a9-%da%86%d9%86%d8%af%d9%86%d9%81%d8%b1%d9%87-%d9%85%d9%88%d8%a8%d8%a7%db%8c%d9%84%db%8c-%da%a9%d9%87-%d9%85%db%8c%d8%aa",
   "https://www.zoomg.ir/game-news/420766-gta-6-scrapped-features-explained/",
   "https://vigiato.net/r/james-russell-optical-storage-pioneer-dies-at-95",
-  "https://vigiato.net/r/new-movies-cinema-release-18-azar"
+  "https://vigiato.net/r/new-movies-cinema-release-18-azar",
+  "https://www.zoomg.ir/game-news/420768-denis-villeneuve-dune-3-adaptation/",
+  "https://www.zoomg.ir/game-news/420767-gamestop-ceo-physical-games-warning/",
+  "https://vigiato.net/r/sahar-dolatshahi-deh-pahlevan-series"
  ],
  "pending": {
   "5ee9d4c0": {
@@ -2672,6 +2675,33 @@
     "link": "https://vigiato.net/r/new-movies-cinema-release-18-azar"
    },
    "ts": 1795953225
+  },
+  "f9b960db": {
+   "text": "🎮 توضیحات دنی ویلنوو در مورد دلیل تفاوت‌های Dune با کتاب‌ها\n\nدنی ویلنوو با دفاع از رویکرد آزاد خود در اقتباس سینمایی، دلایل تغییرات گسترده در داستان تلماسه ۳ را توضیح داد.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420768-denis-villeneuve-dune-3-adaptation/",
+   "item": {
+    "title": "توضیحات دنی ویلنوو در مورد دلیل تفاوت‌های Dune با کتاب‌ها",
+    "summary": "دنی ویلنوو با دفاع از رویکرد آزاد خود در اقتباس سینمایی، دلایل تغییرات گسترده در داستان تلماسه ۳ را توضیح داد.",
+    "link": "https://www.zoomg.ir/game-news/420768-denis-villeneuve-dune-3-adaptation/"
+   },
+   "ts": 1795956117
+  },
+  "14c7c692": {
+   "text": "🎮 مدیرعامل گیم‌استاپ: دیسک‌های فیزیکی بازی‌ها در حال مرگ هستند\n\nمدیرعامل گیم‌استاپ با هشدار درباره کاهش شدید فروش دیسک‌های فیزیکی، از ناشران بزرگ خواست حق مالکیت گیمرها را با توزیع دیجیتال از بین نبرند.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420767-gamestop-ceo-physical-games-warning/",
+   "item": {
+    "title": "مدیرعامل گیم‌استاپ: دیسک‌های فیزیکی بازی‌ها در حال مرگ هستند",
+    "summary": "مدیرعامل گیم‌استاپ با هشدار درباره کاهش شدید فروش دیسک‌های فیزیکی، از ناشران بزرگ خواست حق مالکیت گیمرها را با توزیع دیجیتال از بین نبرند.",
+    "link": "https://www.zoomg.ir/game-news/420767-gamestop-ceo-physical-games-warning/"
+   },
+   "ts": 1795956119
+  },
+  "9098d1b7": {
+   "text": "🎮 نخستین تصویر سحر دولتشاهی در سریال «ده پهلوان» منتشر شد\n\nاو ایفاگر نقش پریخان‌خاتون، دختر محبوب شاه طهماسب صفوی خواهد بود\n\n🔗 منبع: https://vigiato.net/r/sahar-dolatshahi-deh-pahlevan-series",
+   "item": {
+    "title": "نخستین تصویر سحر دولتشاهی در سریال «ده پهلوان» منتشر شد",
+    "summary": "او ایفاگر نقش پریخان‌خاتون، دختر محبوب شاه طهماسب صفوی خواهد بود",
+    "link": "https://vigiato.net/r/sahar-dolatshahi-deh-pahlevan-series"
+   },
+   "ts": 1795956120
   }
  }
 }
