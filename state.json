@@ -1127,18 +1127,11 @@
   "https://www.zoomg.ir/game-news/420756-shrek-2-remastered-scores/",
   "https://vigiato.net/r/harry-potter-new-art-book-with-new-32-page",
   "https://vigiato.net/r/denis-villeneuve-on-dune-part-three-final-shot",
-  "https://vigiato.net/r/black-lake-horror-game-wishlist-milestone"
+  "https://vigiato.net/r/black-lake-horror-game-wishlist-milestone",
+  "https://www.zoomg.ir/game-news/420759-phantom-blade-zero-pc-update/",
+  "https://www.zoomg.ir/cinema-news/420757-doctor-doom-son-revealed/"
  ],
  "pending": {
-  "0864d944": {
-   "text": "🎮 رویداد مشترک بازی‌های Delta Force و Metal Gear Solid فردا آغاز می‌شود\n\nرویداد مشترک بازی‌های Delta Force و Metal Gear Solid Delta: Snake Eater پس از وقفه‌ای طولانی سرانجام از فردا آغاز می‌شود.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420650-delta-force-metal-gear-solid-crossover/",
-   "item": {
-    "title": "رویداد مشترک بازی‌های Delta Force و Metal Gear Solid فردا آغاز می‌شود",
-    "summary": "رویداد مشترک بازی‌های Delta Force و Metal Gear Solid Delta: Snake Eater پس از وقفه‌ای طولانی سرانجام از فردا آغاز می‌شود.",
-    "link": "https://www.zoomg.ir/game-news/420650-delta-force-metal-gear-solid-crossover/"
-   },
-   "ts": 1795671716
-  },
   "1c796fbe": {
    "text": "🎮 استفاده از هوش مصنوعی در یوبیسافت اجباری شده است\n\nتوسعه‌دهندگان یوبیسافت برای تصویب طرح‌های جدید ملزم به استفاده از هوش مصنوعی یا ارائه‌ی دلایل دقیق برای عدم به‌کارگیری آن هستند.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420652-ubisoft-generative-ai-pitch-mandate/",
    "item": {
@@ -2677,6 +2670,24 @@
     "link": "https://vigiato.net/r/black-lake-horror-game-wishlist-milestone"
    },
    "ts": 1795927124
+  },
+  "cfd59d50": {
+   "text": "🎮 آپدیت جدید بازی Phantom Blade Zero با هدف بهینه‌سازی بهتر منتشر شد\n\nاستودیوی S-GAME با انتشار به‌روزرسانی جدید بازی Phantom Blade Zero، مصرف رم و حافظه گرافیک را روی کامپیوترهای شخصی کاهش داد.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420759-phantom-blade-zero-pc-update/",
+   "item": {
+    "title": "آپدیت جدید بازی Phantom Blade Zero با هدف بهینه‌سازی بهتر منتشر شد",
+    "summary": "استودیوی S-GAME با انتشار به‌روزرسانی جدید بازی Phantom Blade Zero، مصرف رم و حافظه گرافیک را روی کامپیوترهای شخصی کاهش داد.",
+    "link": "https://www.zoomg.ir/game-news/420759-phantom-blade-zero-pc-update/"
+   },
+   "ts": 1795933573
+  },
+  "a997ba10": {
+   "text": "🎮 افشای نام فرزند دکتر دووم در جدیدترین تیزر فیلم Avengers: Doomsday\n\nجدیدترین تیزر Avengers Doomsday با نمایش نام فرزند دکتر دووم روی یک سنگ یادبود، ابعاد داستانی تازه‌ای از تقابل پدران و فرزندان را فاش کرد.\n\n🔗 منبع: https://www.zoomg.ir/cinema-news/420757-doctor-doom-son-revealed/",
+   "item": {
+    "title": "افشای نام فرزند دکتر دووم در جدیدترین تیزر فیلم Avengers: Doomsday",
+    "summary": "جدیدترین تیزر Avengers Doomsday با نمایش نام فرزند دکتر دووم روی یک سنگ یادبود، ابعاد داستانی تازه‌ای از تقابل پدران و فرزندان را فاش کرد.",
+    "link": "https://www.zoomg.ir/cinema-news/420757-doctor-doom-son-revealed/"
+   },
+   "ts": 1795933575
   }
  }
 }
