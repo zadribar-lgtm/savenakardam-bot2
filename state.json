@@ -1172,27 +1172,10 @@
   "https://www.zoomg.ir/cinema-news/420782-adam-driver-lily-may-b/",
   "https://www.zoomg.ir/game-news/420784-rdr2-steam-concurrent-player-record/",
   "https://www.zoomg.ir/game-news/420786-rockstar-employees-vote-against-union/",
-  "https://www.zoomg.ir/game-news/420785-xbox-elite-3-leak/"
+  "https://www.zoomg.ir/game-news/420785-xbox-elite-3-leak/",
+  "https://www.zoomg.ir/game-news/420787-gta-6-120fps-ps5-pro/"
  ],
  "pending": {
-  "9846e293": {
-   "text": "🎮 ۳۰ درصد بازیکان GTA 6 به خرید گل برای نزدیکان خود تمایل پیدا کرده‌اند\n\nنتایج یک نظرسنجی جدید نشان می‌دهد تجربه GTA 6 احساسات متفاوتی مانند خرید گل تا آسیب ناخواسته به گربه‌ها را به همراه داشته است.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420685-gta-6-player-survey-results/",
-   "item": {
-    "title": "۳۰ درصد بازیکان GTA 6 به خرید گل برای نزدیکان خود تمایل پیدا کرده‌اند",
-    "summary": "نتایج یک نظرسنجی جدید نشان می‌دهد تجربه GTA 6 احساسات متفاوتی مانند خرید گل تا آسیب ناخواسته به گربه‌ها را به همراه داشته است.",
-    "link": "https://www.zoomg.ir/game-news/420685-gta-6-player-survey-results/"
-   },
-   "ts": 1795727977
-  },
-  "a85bb01c": {
-   "text": "🎮 مدیر ارشد ایکس باکس از تحول اساسی برند در سال ۲۰۲۷ می‌گوید\n\nمایکروسافت قصد دارد از سال ۲۰۲۷ پیوند تبلیغاتی میان برند ایکس باکس و بازی‌های فرست‌پارتی خود را تقویت کند.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420684-xbox-branding-strategy-shift-2027/",
-   "item": {
-    "title": "مدیر ارشد ایکس باکس از تحول اساسی برند در سال ۲۰۲۷ می‌گوید",
-    "summary": "مایکروسافت قصد دارد از سال ۲۰۲۷ پیوند تبلیغاتی میان برند ایکس باکس و بازی‌های فرست‌پارتی خود را تقویت کند.",
-    "link": "https://www.zoomg.ir/game-news/420684-xbox-branding-strategy-shift-2027/"
-   },
-   "ts": 1795727979
-  },
   "eb9f8091": {
    "text": "🎮 انبرنیک از کنسول دستی RG 47G1 رونمایی کرد\n\nانبرنیک از کنسول دستی جدید RG 47G1 مجهز به سیستم‌عامل اندروید، پردازنده‌ی کوالکام و نمایشگر ۱۲۰ هرتز رونمایی کرد.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420686-anbernic-rg-47g1-handheld-announcement/",
    "item": {
@@ -2650,6 +2633,15 @@
     "link": "https://www.zoomg.ir/game-news/420785-xbox-elite-3-leak/"
    },
    "ts": 1795987033
+  },
+  "d232dd9f": {
+   "text": "🎮 اجرای ۱۲۰ فریم GTA 6 روی پلی استیشن ۵ پرو دستکاری‌شده\n\nیک مادساز با دستکاری سخت‌افزاری و نرم‌افزاری پلی استیشن ۵ پرو موفق به اجرای بازی GTA 6 با نرخ ۱۲۰ فریم شد.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420787-gta-6-120fps-ps5-pro/",
+   "item": {
+    "title": "اجرای ۱۲۰ فریم GTA 6 روی پلی استیشن ۵ پرو دستکاری‌شده",
+    "summary": "یک مادساز با دستکاری سخت‌افزاری و نرم‌افزاری پلی استیشن ۵ پرو موفق به اجرای بازی GTA 6 با نرخ ۱۲۰ فریم شد.",
+    "link": "https://www.zoomg.ir/game-news/420787-gta-6-120fps-ps5-pro/"
+   },
+   "ts": 1795989769
   }
  }
 }
