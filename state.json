@@ -1170,7 +1170,9 @@
   "https://www.zoomg.ir/cinema-news/420781-steps-scores/",
   "https://www.zoomg.ir/game-news/420783-supermassive-games-psychological-horror-adventure/",
   "https://www.zoomg.ir/cinema-news/420782-adam-driver-lily-may-b/",
-  "https://www.zoomg.ir/game-news/420784-rdr2-steam-concurrent-player-record/"
+  "https://www.zoomg.ir/game-news/420784-rdr2-steam-concurrent-player-record/",
+  "https://www.zoomg.ir/game-news/420786-rockstar-employees-vote-against-union/",
+  "https://www.zoomg.ir/game-news/420785-xbox-elite-3-leak/"
  ],
  "pending": {
   "9846e293": {
@@ -2630,6 +2632,24 @@
     "link": "https://www.zoomg.ir/game-news/420784-rdr2-steam-concurrent-player-record/"
    },
    "ts": 1795984121
+  },
+  "968a73e5": {
+   "text": "🎮 برنامه‌نویس GTA 6 از مدیریت راک‌استار و محیط کاری شرکت تمجید کرد\n\nبیش از ۷۵ درصد از کارکنان استودیوی راک‌استار به تشکیل اتحادیه‌ی کارگری رای منفی دادند.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420786-rockstar-employees-vote-against-union/",
+   "item": {
+    "title": "برنامه‌نویس GTA 6 از مدیریت راک‌استار و محیط کاری شرکت تمجید کرد",
+    "summary": "بیش از ۷۵ درصد از کارکنان استودیوی راک‌استار به تشکیل اتحادیه‌ی کارگری رای منفی دادند.",
+    "link": "https://www.zoomg.ir/game-news/420786-rockstar-employees-vote-against-union/"
+   },
+   "ts": 1795987032
+  },
+  "49e27910": {
+   "text": "🎮 مشخصات کنترلر ایکس باکس Elite Series 3 در ویدیوهای جدید لو رفت\n\nمشخصات فنی و ویدیوی عملکرد کنترلر معرفی‌نشده‌ی ایکس باکس Elite Controller Series 3 با افشای نسخه‌ی آزمایشی در ردیت آشکار شد.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420785-xbox-elite-3-leak/",
+   "item": {
+    "title": "مشخصات کنترلر ایکس باکس Elite Series 3 در ویدیوهای جدید لو رفت",
+    "summary": "مشخصات فنی و ویدیوی عملکرد کنترلر معرفی‌نشده‌ی ایکس باکس Elite Controller Series 3 با افشای نسخه‌ی آزمایشی در ردیت آشکار شد.",
+    "link": "https://www.zoomg.ir/game-news/420785-xbox-elite-3-leak/"
+   },
+   "ts": 1795987033
   }
  }
 }
