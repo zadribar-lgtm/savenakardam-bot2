@@ -1159,27 +1159,10 @@
   "https://vigiato.net/r/mordegi-series-amin-hosseinpour",
   "https://vigiato.net/r/monica-bellucci-james-bond-ageism-mel-gibson",
   "https://www.zoomg.ir/tech-news/420773-james-russell-cd-inventor-dies/",
-  "https://www.zoomg.ir/game-news/420771-mafia-ii-unofficial-android-port/"
+  "https://www.zoomg.ir/game-news/420771-mafia-ii-unofficial-android-port/",
+  "https://www.zoomg.ir/game-news/420775-elder-scrolls-6-sentinel-update/"
  ],
  "pending": {
-  "b3f2828e": {
-   "text": "🎮 فیلم کنستانتین ۲ با درجه سنی بزرگسال و فضایی بسیار تاریک ساخته می‌شود\n\nفرانسیس لارنس کارگردان سینما اعلام کرد دنباله فیلم کنستانتین با رده‌بندی سنی بزرگسال و فضایی بسیار تاریک‌تر از نسخه اول تولید می‌شود.\n\n🔗 منبع: https://www.zoomg.ir/cinema-news/420676-constantine-2-r-rated-update/",
-   "item": {
-    "title": "فیلم کنستانتین ۲ با درجه سنی بزرگسال و فضایی بسیار تاریک ساخته می‌شود",
-    "summary": "فرانسیس لارنس کارگردان سینما اعلام کرد دنباله فیلم کنستانتین با رده‌بندی سنی بزرگسال و فضایی بسیار تاریک‌تر از نسخه اول تولید می‌شود.",
-    "link": "https://www.zoomg.ir/cinema-news/420676-constantine-2-r-rated-update/"
-   },
-   "ts": 1795708019
-  },
-  "8ea227c0": {
-   "text": "🎮 فیلم ددپول ۴ در دست ساخت است؛ بازگشت رایان رینولدز در نقش شخصیت اصلی\n\nمارول استودیوز مراحل اولیه‌ی توسعه‌ی قسمت چهارم فیلم ددپول را با حضور رایان رینولدز آغاز کرده است.\n\n🔗 منبع: https://www.zoomg.ir/cinema-news/420674-ryan-reynolds-deadpool-4-marvel/",
-   "item": {
-    "title": "فیلم ددپول ۴ در دست ساخت است؛ بازگشت رایان رینولدز در نقش شخصیت اصلی",
-    "summary": "مارول استودیوز مراحل اولیه‌ی توسعه‌ی قسمت چهارم فیلم ددپول را با حضور رایان رینولدز آغاز کرده است.",
-    "link": "https://www.zoomg.ir/cinema-news/420674-ryan-reynolds-deadpool-4-marvel/"
-   },
-   "ts": 1795708021
-  },
   "a765e707": {
    "text": "🎮 تیزر جدید Avengers: Doomsday تقابل مگنیتو و دکتر دووم را نمایش می‌دهد\n\nتیزر تبلیغاتی جدید فیلم Avengers: Doomsday با نمایش تقابل مگنیتو و دکتر دووم منتشر شد.\n\n🔗 منبع: https://www.zoomg.ir/cinema-news/420678-avengers-doomsday-teaser-magneto-doom/",
    "item": {
@@ -2682,6 +2665,15 @@
     "link": "https://www.zoomg.ir/game-news/420771-mafia-ii-unofficial-android-port/"
    },
    "ts": 1795965218
+  },
+  "33ce2fbc": {
+   "text": "🎮 تاد هاوارد از پیشرفت سریع The Elder Scrolls 6 خبر داد\n\nتاد هاوارد اعلام کرد روند توسعه The Elder Scrolls 6: Sentinel با سرعت بسیار خوبی طبق برنامه‌ریزی قبلی استودیو پیش می‌رود.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420775-elder-scrolls-6-sentinel-update/",
+   "item": {
+    "title": "تاد هاوارد از پیشرفت سریع The Elder Scrolls 6 خبر داد",
+    "summary": "تاد هاوارد اعلام کرد روند توسعه The Elder Scrolls 6: Sentinel با سرعت بسیار خوبی طبق برنامه‌ریزی قبلی استودیو پیش می‌رود.",
+    "link": "https://www.zoomg.ir/game-news/420775-elder-scrolls-6-sentinel-update/"
+   },
+   "ts": 1795967736
   }
  }
 }
