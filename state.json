@@ -1230,36 +1230,10 @@
   "https://vigiato.net/r/no-mans-sky-on-ps5-to-get-qssr-developers-promised-a-colossal-difference-in-graphics",
   "https://www.zoomg.ir/game-news/420816-yager-development-files-for-bankruptcy/",
   "https://www.zoomg.ir/cinema-news/420820-channing-tatum-too-old-gambit/",
-  "https://vigiato.net/r/im-already-too-old-channing-tatum-doubts-he-will-play-gambit-in-the-new-x-men"
+  "https://vigiato.net/r/im-already-too-old-channing-tatum-doubts-he-will-play-gambit-in-the-new-x-men",
+  "https://www.zoomg.ir/game-news/420817-gta-6-japan-sales-charts/"
  ],
  "pending": {
-  "91be81ed": {
-   "text": "🎮 طرفداران به حضور کیلین مورفی در نقش دکتر دووم مشکوک شدند\n\nتیزر تازه فیلم سینمایی جدید مارول تردیدهای گسترده‌ای میان هواداران درباره هویت بازیگر نقش دکتر دووم ایجاد کرده است.\n\n🔗 منبع: https://www.zoomg.ir/cinema-news/420717-avengers-doomsday-cillian-murphy-theory/",
-   "item": {
-    "title": "طرفداران به حضور کیلین مورفی در نقش دکتر دووم مشکوک شدند",
-    "summary": "تیزر تازه فیلم سینمایی جدید مارول تردیدهای گسترده‌ای میان هواداران درباره هویت بازیگر نقش دکتر دووم ایجاد کرده است.",
-    "link": "https://www.zoomg.ir/cinema-news/420717-avengers-doomsday-cillian-murphy-theory/"
-   },
-   "ts": 1795803629
-  },
-  "03bba1d8": {
-   "text": "🎮 هیدئو کوجیما از استودیوی سازنده بازی‌های ویچر و سایبرپانک بازدید کرد\n\nهیدئو کوجیما در سفر اخیر خود به لهستان با اعضای استودیوی سی‌دی پراجکت رد دیدار کرد و تصویری از ضیافت شام مشترک منتشر کرد.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420716-kojima-visits-cd-projekt-red/",
-   "item": {
-    "title": "هیدئو کوجیما از استودیوی سازنده بازی‌های ویچر و سایبرپانک بازدید کرد",
-    "summary": "هیدئو کوجیما در سفر اخیر خود به لهستان با اعضای استودیوی سی‌دی پراجکت رد دیدار کرد و تصویری از ضیافت شام مشترک منتشر کرد.",
-    "link": "https://www.zoomg.ir/game-news/420716-kojima-visits-cd-projekt-red/"
-   },
-   "ts": 1795803630
-  },
-  "4b3f61f2": {
-   "text": "🎮 بررسی بازی موبایلی Songs of Conquest – نجوای جنگ و خون\n\nاگر علاقه‌مند به تجربه بازی‌های استراتژیک موبایلی هستید، در این مطلب با بررسی بازی iOS و اندروید Songs of Conquest همراه ویجیاتو باشید.\n\n🔗 منبع: https://vigiato.net/r/songs-of-conquest-mobile-game-review",
-   "item": {
-    "title": "بررسی بازی موبایلی Songs of Conquest – نجوای جنگ و خون",
-    "summary": "اگر علاقه‌مند به تجربه بازی‌های استراتژیک موبایلی هستید، در این مطلب با بررسی بازی iOS و اندروید Songs of Conquest همراه ویجیاتو باشید.",
-    "link": "https://vigiato.net/r/songs-of-conquest-mobile-game-review"
-   },
-   "ts": 1795803632
-  },
   "7621a3b5": {
    "text": "🎮 سیستم مورد نیاز بازی Exodus اعلام شد\n\nمشخصات فنی سیستم مورد نیاز بازی علمی‌تخیلی Exodus برای کامپیوترهای شخصی اعلام شد.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420718-exodus-pc-system-requirements-revealed/",
    "item": {
@@ -2762,6 +2736,15 @@
     "link": "https://vigiato.net/r/im-already-too-old-channing-tatum-doubts-he-will-play-gambit-in-the-new-x-men"
    },
    "ts": 1796060398
+  },
+  "fd7290dc": {
+   "text": "🎮 بازی GTA 6 صدرنشین جدول فروش ژاپن شد\n\nبازی Grand Theft Auto 6 با وجود اعمال سانسور در نسخه‌ی ژاپنی، توانست با فروش فراتر از ۲۰۰ هزار نسخه در هفته‌ی نخست، صدر جدول فروش فیزیکی ژاپن را تصاحب کند.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420817-gta-6-japan-sales-charts/",
+   "item": {
+    "title": "بازی GTA 6 صدرنشین جدول فروش ژاپن شد",
+    "summary": "بازی Grand Theft Auto 6 با وجود اعمال سانسور در نسخه‌ی ژاپنی، توانست با فروش فراتر از ۲۰۰ هزار نسخه در هفته‌ی نخست، صدر جدول فروش فیزیکی ژاپن را تصاحب کند.",
+    "link": "https://www.zoomg.ir/game-news/420817-gta-6-japan-sales-charts/"
+   },
+   "ts": 1796063743
   }
  }
 }
