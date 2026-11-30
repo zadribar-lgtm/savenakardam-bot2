@@ -1175,18 +1175,12 @@
   "https://www.zoomg.ir/game-news/420785-xbox-elite-3-leak/",
   "https://www.zoomg.ir/game-news/420787-gta-6-120fps-ps5-pro/",
   "https://www.zoomg.ir/game-news/420788-ubisoft-rayman-remakes-possibility/",
-  "https://vigiato.net/r/the-elder-scrolls-sentinel-is-in-full-production"
+  "https://vigiato.net/r/the-elder-scrolls-sentinel-is-in-full-production",
+  "https://www.zoomg.ir/game-news/420789-no-mans-sky-ps5-qssr/",
+  "https://vigiato.net/r/red-dead-redemption-2-breaks-player-peak-count-on-pc",
+  "https://vigiato.net/r/dune-part-three-is-a-free-adaptation-of-dune-messiah"
  ],
  "pending": {
-  "2553dccf": {
-   "text": "🎮 چگونه باگ آب‌و‌هوای ثابت GTA 6 را در پلی استیشن ۵ رفع کنیم؟\n\nبازیکنان GTA 6 با پاک‌سازی حافظه‌ی موقت کنسول پلی استیشن ۵ توانستند نقص فنی سیستم آب‌وهوای پویا را برطرف کنند.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420688-gta-6-weather-bug-fix/",
-   "item": {
-    "title": "چگونه باگ آب‌و‌هوای ثابت GTA 6 را در پلی استیشن ۵ رفع کنیم؟",
-    "summary": "بازیکنان GTA 6 با پاک‌سازی حافظه‌ی موقت کنسول پلی استیشن ۵ توانستند نقص فنی سیستم آب‌وهوای پویا را برطرف کنند.",
-    "link": "https://www.zoomg.ir/game-news/420688-gta-6-weather-bug-fix/"
-   },
-   "ts": 1795753971
-  },
   "c5355a14": {
    "text": "🎮 پست جنجالی گیت‌هاب درباره پورت پی‌سی GTA 6 بلافاصله پاک شد\n\nپلتفرم گیت‌هاب پستی در ستایش پورت پی‌سی نسخه پلی استیشن ۵ بازی GTA 6 منتشر و بلافاصله آن را حذف کرد.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420689-github-deletes-gta-6-post/",
    "item": {
@@ -2644,6 +2638,33 @@
     "link": "https://vigiato.net/r/the-elder-scrolls-sentinel-is-in-full-production"
    },
    "ts": 1796010234
+  },
+  "5ef233c7": {
+   "text": "🎮 تغییر باورنکردنی گرافیک No Man's Sky با فناوری جدید پلی استیشن ۵\n\nاستودیوی هلو گیمز از جهش چشمگیر کیفیت تصویر بازی No Man's Sky پس از بهره‌گیری از فناوری ارتقای مقیاس QSSR سونی خبر داد.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420789-no-mans-sky-ps5-qssr/",
+   "item": {
+    "title": "تغییر باورنکردنی گرافیک No Man's Sky با فناوری جدید پلی استیشن ۵",
+    "summary": "استودیوی هلو گیمز از جهش چشمگیر کیفیت تصویر بازی No Man's Sky پس از بهره‌گیری از فناوری ارتقای مقیاس QSSR سونی خبر داد.",
+    "link": "https://www.zoomg.ir/game-news/420789-no-mans-sky-ps5-qssr/"
+   },
+   "ts": 1796014360
+  },
+  "08e9f51e": {
+   "text": "🎮 رکورد بازیکنان همزمان بازی Red Dead Redemption 2 شکسته شد\n\nفوموی جی‌تی‌ای از هر جهت به نفع راکستار گیمز است\n\n🔗 منبع: https://vigiato.net/r/red-dead-redemption-2-breaks-player-peak-count-on-pc",
+   "item": {
+    "title": "رکورد بازیکنان همزمان بازی Red Dead Redemption 2  شکسته شد",
+    "summary": "فوموی جی‌تی‌ای از هر جهت به نفع راکستار گیمز است",
+    "link": "https://vigiato.net/r/red-dead-redemption-2-breaks-player-peak-count-on-pc"
+   },
+   "ts": 1796014362
+  },
+  "6f15ebf0": {
+   "text": "🎮 دنی ویلنوو: اقتباس Dune 3 از کتاب بسیار آزادانه است\n\n«وقتی اقتباس می‌سازید، برخی چیزها را می‌کشید.»\n\n🔗 منبع: https://vigiato.net/r/dune-part-three-is-a-free-adaptation-of-dune-messiah",
+   "item": {
+    "title": "دنی ویلنوو: اقتباس Dune 3 از کتاب بسیار آزادانه است",
+    "summary": "«وقتی اقتباس می‌سازید، برخی چیزها را می‌کشید.»",
+    "link": "https://vigiato.net/r/dune-part-three-is-a-free-adaptation-of-dune-messiah"
+   },
+   "ts": 1796014363
   }
  }
 }
