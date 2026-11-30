@@ -1235,18 +1235,11 @@
   "https://www.zoomg.ir/game-news/420819-rockstar-next-game-after-gta-6/",
   "https://www.zoomg.ir/cinema-news/420818-sam-heughan-joins-hunt-for-gollum/",
   "https://vigiato.net/r/warhammer-survivors-mobile-game-review",
-  "https://www.zoomg.ir/game-news/420821-witcher-4-dev-praises-gta-6/"
+  "https://www.zoomg.ir/game-news/420821-witcher-4-dev-praises-gta-6/",
+  "https://www.zoomg.ir/game-news/420823-gta-6-sideways-expansion-plans/",
+  "https://www.zoomg.ir/movie-tv-show-review/420739-steps-animation-review/"
  ],
  "pending": {
-  "b3f841eb": {
-   "text": "🎮 حضور کاپیتان پرایس در فیلم اقتباسی Call of Duty تأیید شد\n\nکارگردان فیلم Call of Duty از احتمال بسیار بالای حضور کاپیتان پرایس در فیلم و آغاز فرآیند انتخاب بازیگران خبر داد.\n\n🔗 منبع: https://www.zoomg.ir/cinema-news/420720-cod-movie-captain-price/",
-   "item": {
-    "title": "حضور کاپیتان پرایس در فیلم اقتباسی Call of Duty تأیید شد",
-    "summary": "کارگردان فیلم Call of Duty از احتمال بسیار بالای حضور کاپیتان پرایس در فیلم و آغاز فرآیند انتخاب بازیگران خبر داد.",
-    "link": "https://www.zoomg.ir/cinema-news/420720-cod-movie-captain-price/"
-   },
-   "ts": 1795813894
-  },
   "b04ef286": {
    "text": "🎮 مادسازها بخش چندنفره را به پورت غیررسمی GTA 6 آوردند\n\nجامعه‌ی مادسازها تنها یک هفته پس از عرضه‌ی GTA 6 روی کنسول‌ها، بخش چندنفره را به پورت غیررسمی کامپیوتر اضافه کردند.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420721-modders-multiplayer-gta-6-pc/",
    "item": {
@@ -2731,6 +2724,24 @@
     "link": "https://www.zoomg.ir/game-news/420821-witcher-4-dev-praises-gta-6/"
    },
    "ts": 1796070291
+  },
+  "90886a5b": {
+   "text": "🎮 محتوای اضافی بازی GTA 6 احتمالا با سرعت بالایی منتشر می‌شود\n\nراک‌استار گیمز با بهره‌گیری از زیرساخت‌های فنی توسعه‌یافته قصد دارد محتوای جدید بازی GTA 6 را با سرعت بیشتری عرضه کند.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420823-gta-6-sideways-expansion-plans/",
+   "item": {
+    "title": "محتوای اضافی بازی GTA 6 احتمالا با سرعت بالایی منتشر می‌شود",
+    "summary": "راک‌استار گیمز با بهره‌گیری از زیرساخت‌های فنی توسعه‌یافته قصد دارد محتوای جدید بازی GTA 6 را با سرعت بیشتری عرضه کند.",
+    "link": "https://www.zoomg.ir/game-news/420823-gta-6-sideways-expansion-plans/"
+   },
+   "ts": 1796073209
+  },
+  "ac3b1b64": {
+   "text": "🎮 نقد انیمیشن خواهران ناتنی (Steps) | وقتی سیندرلا به کفش اش فکر نمی‌‌ کند\n\nخواهران ناتنی با تغییر زاویه دید از سیندرلا به لیلیث و مارگو، جهانی خاکستری می‌سازد و مرزبندی سنتی خیر و شر را دگرگون می‌کند. همراه زومجی باشید.\n\n🔗 منبع: https://www.zoomg.ir/movie-tv-show-review/420739-steps-animation-review/",
+   "item": {
+    "title": "نقد انیمیشن خواهران ناتنی (Steps) | وقتی سیندرلا به کفش اش فکر نمی‌‌ کند",
+    "summary": "خواهران ناتنی با تغییر زاویه دید از سیندرلا به لیلیث و مارگو، جهانی خاکستری می‌سازد و مرزبندی سنتی خیر و شر را دگرگون می‌کند. همراه زومجی باشید.",
+    "link": "https://www.zoomg.ir/movie-tv-show-review/420739-steps-animation-review/"
+   },
+   "ts": 1796073211
   }
  }
 }
