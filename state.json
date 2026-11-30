@@ -1208,36 +1208,15 @@
   "https://vigiato.net/r/im-gonna-become-a-late-in-life-gamer-carly-rae-jepsen-reacts-after-gta-6-ignites-run-away-with-me-revival",
   "https://www.zoomg.ir/game-news/420804-gta-6-vehicle-simulation-overhaul/",
   "https://vigiato.net/r/gta-6-mod-menu-has-users-playing-as-rockstar-president-sam-houser",
-  "https://vigiato.net/r/hbos-harry-potter-series-finally-shows-off-its-reimagined-hogwarts-castle"
+  "https://vigiato.net/r/hbos-harry-potter-series-finally-shows-off-its-reimagined-hogwarts-castle",
+  "https://www.zoomg.ir/game-news/420808-lords-fallen-2-identity/",
+  "https://www.zoomg.ir/game-news/420807-gta-6-new-update-fixes/",
+  "https://www.zoomg.ir/pr/420805-layi-bazi-reportage-november-2026/",
+  "https://www.zoomg.ir/game-news/420803-clt-steam-early-access-release/",
+  "https://vigiato.net/r/david-fincher-explains-why-leonardo-dicaprio-turned-down-cliff-booth-return-as-chubby-rick-dalton-i-think-im-gonna-sit-this-one-out",
+  "https://vigiato.net/r/john-waynes-name-may-be-removed-from-orange-county-airport-actors-son-responds"
  ],
  "pending": {
-  "db1598f3": {
-   "text": "🎮 فستیوال بازی‌های ساخته شده بدون AI در استیم آغاز شد\n\nتوسعه‌دهندگان مستقل در اعتراض به آثار بی‌کیفیت هوش مصنوعی، فستیوالی با بیش از ۹۰ بازی کاملا انسانی در استیم برپا کردند.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420704-games-without-ai-festival-steam/",
-   "item": {
-    "title": "فستیوال بازی‌های ساخته شده بدون AI در استیم آغاز شد",
-    "summary": "توسعه‌دهندگان مستقل در اعتراض به آثار بی‌کیفیت هوش مصنوعی، فستیوالی با بیش از ۹۰ بازی کاملا انسانی در استیم برپا کردند.",
-    "link": "https://www.zoomg.ir/game-news/420704-games-without-ai-festival-steam/"
-   },
-   "ts": 1795782405
-  },
-  "71b61a06": {
-   "text": "🎮 عرضه رسمی لگو گودزیلا با ۵۳۶۳ قطعه و قیمت ۴۵۰ دلار\n\nلگو رسما ست عظیم گودزیلا را با بیش از پنج هزار قطعه و هدیه‌ای رایگان به مناسبت بلک فرایدی روانه بازار کرد.\n\n🔗 منبع: https://www.zoomg.ir/toy-articles/420703-lego-godzilla-black-friday-release/",
-   "item": {
-    "title": "عرضه رسمی لگو گودزیلا با ۵۳۶۳ قطعه و قیمت ۴۵۰ دلار",
-    "summary": "لگو رسما ست عظیم گودزیلا را با بیش از پنج هزار قطعه و هدیه‌ای رایگان به مناسبت بلک فرایدی روانه بازار کرد.",
-    "link": "https://www.zoomg.ir/toy-articles/420703-lego-godzilla-black-friday-release/"
-   },
-   "ts": 1795782406
-  },
-  "4fe22490": {
-   "text": "🎮 بلیزارد برای مقابله با سوءاستفاده بازیکنان WoW: Forever دست به کار شده است\n\nپلیس میدان نبرد خیابان آلترک: «زرنگ بازی نداریم!»\n\n🔗 منبع: https://vigiato.net/r/blizzard-steps-in-as-world-of-warcraft-forever-fans-exploit-alterac-valley-for-reputation-but-pvp-players-think-its-a-little-too-late",
-   "item": {
-    "title": "بلیزارد برای مقابله با سوءاستفاده بازیکنان WoW: Forever دست به کار شده است",
-    "summary": "پلیس میدان نبرد خیابان آلترک: «زرنگ بازی نداریم!»",
-    "link": "https://vigiato.net/r/blizzard-steps-in-as-world-of-warcraft-forever-fans-exploit-alterac-valley-for-reputation-but-pvp-players-think-its-a-little-too-late"
-   },
-   "ts": 1795782407
-  },
   "9203a664": {
    "text": "🎮 بهترین انیمیشن های ۲۰۲۶؛ از داستان اسباب بازی تا سگ‌های نگهبان\n\nدر این مقاله به معرفی و بررسی انیمیشن‌های مهم ۲۰۲۶ که تا به امروز منتشر شده‌اند، پرداخته‌ایم. با این مقاله همراه زومجی باشید.\n\n🔗 منبع: https://www.zoomg.ir/cinema-articles/420051-the-best-animations-2026-zoomg/",
    "item": {
@@ -2758,6 +2737,60 @@
     "link": "https://vigiato.net/r/hbos-harry-potter-series-finally-shows-off-its-reimagined-hogwarts-castle"
    },
    "ts": 1796040271
+  },
+  "be0ab73d": {
+   "text": "🎮 سازندگان Lords of the Fallen 2: ما فرام‌سافتور نیستیم\n\nتیم توسعه Lords of the Fallen 2 اعلام کرد با وجود شباهت‌ها، اثر جدید آن‌ها کپی مستقیمی از آثار فرام‌سافتور نخواهد بود.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420808-lords-fallen-2-identity/",
+   "item": {
+    "title": "سازندگان Lords of the Fallen 2: ما فرام‌سافتور نیستیم",
+    "summary": "تیم توسعه Lords of the Fallen 2 اعلام کرد با وجود شباهت‌ها، اثر جدید آن‌ها کپی مستقیمی از آثار فرام‌سافتور نخواهد بود.",
+    "link": "https://www.zoomg.ir/game-news/420808-lords-fallen-2-identity/"
+   },
+   "ts": 1796044671
+  },
+  "048a5a8a": {
+   "text": "🎮 دومین آپدیت GTA 6 منتشر شد؛ خداحافظی با دوربین اول‌شخص و آب‌وهوای ثابت\n\nراک‌استار گیمز با انتشار آپدیت جدیدی برای GTA 6، چرخه آب‌وهوا و خطاهای گرافیکی و گیم‌پلی را برطرف کرد.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420807-gta-6-new-update-fixes/",
+   "item": {
+    "title": "دومین آپدیت GTA 6 منتشر شد؛ خداحافظی با دوربین اول‌شخص و آب‌وهوای ثابت",
+    "summary": "راک‌استار گیمز با انتشار آپدیت جدیدی برای GTA 6، چرخه آب‌وهوا و خطاهای گرافیکی و گیم‌پلی را برطرف کرد.",
+    "link": "https://www.zoomg.ir/game-news/420807-gta-6-new-update-fixes/"
+   },
+   "ts": 1796044673
+  },
+  "c69368ee": {
+   "text": "🎮 رانندگی مجازی، جایزه واقعی؛ با «لایی‌بازی» همراه‌مکانیک ۵۰۰ میلیون برنده شو\n\nاین کل انداختن و لایی کشیدن، به جای خطر جایزه دارد! جایزه آن هم تخفیف 500 میلیون تومانی خرید خودروی واقعی از همراه‌مکانیک است.\n\n🔗 منبع: https://www.zoomg.ir/pr/420805-layi-bazi-reportage-november-2026/",
+   "item": {
+    "title": "رانندگی مجازی، جایزه واقعی؛ با «لایی‌بازی» همراه‌مکانیک ۵۰۰ میلیون برنده شو",
+    "summary": "این کل انداختن و لایی کشیدن، به جای خطر جایزه دارد! جایزه آن هم تخفیف 500 میلیون تومانی خرید خودروی واقعی از همراه‌مکانیک است.",
+    "link": "https://www.zoomg.ir/pr/420805-layi-bazi-reportage-november-2026/"
+   },
+   "ts": 1796044674
+  },
+  "25df2259": {
+   "text": "🎮 بازی جهان‌باز C.L.T با الهام از نسخه‌های کلاسیک GTA منتشر شد\n\nبازی جهان‌باز و جنایی C.L.T با الهام از نسخه‌های کلاسیک مجموعه‌ی جی‌تی‌ای در استیم منتشر شد.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420803-clt-steam-early-access-release/",
+   "item": {
+    "title": "بازی جهان‌باز C.L.T با الهام از نسخه‌های کلاسیک GTA منتشر شد",
+    "summary": "بازی جهان‌باز و جنایی C.L.T با الهام از نسخه‌های کلاسیک مجموعه‌ی جی‌تی‌ای در استیم منتشر شد.",
+    "link": "https://www.zoomg.ir/game-news/420803-clt-steam-early-access-release/"
+   },
+   "ts": 1796044677
+  },
+  "bfcbc780": {
+   "text": "🎮 دیوید فینچر دلیل کنار کشیدن دی‌کاپریو برای حضور در فیلم جدید تارانتینو را توضیح داد\n\nفینچر از تصمیم ریک دالتون هیچ شوکه نشده است\n\n🔗 منبع: https://vigiato.net/r/david-fincher-explains-why-leonardo-dicaprio-turned-down-cliff-booth-return-as-chubby-rick-dalton-i-think-im-gonna-sit-this-one-out",
+   "item": {
+    "title": "دیوید فینچر دلیل کنار کشیدن دی‌کاپریو برای حضور در فیلم جدید تارانتینو را توضیح داد",
+    "summary": "فینچر از تصمیم ریک دالتون هیچ شوکه نشده است",
+    "link": "https://vigiato.net/r/david-fincher-explains-why-leonardo-dicaprio-turned-down-cliff-booth-return-as-chubby-rick-dalton-i-think-im-gonna-sit-this-one-out"
+   },
+   "ts": 1796044678
+  },
+  "325ee15a": {
+   "text": "🎮 نام جان وین پس از پنجاه سال از فرودگاه اورنج کانتی برداشته می‌شود\n\nمیراث جان وین به یک فرودگاه وابسته نیست\n\n🔗 منبع: https://vigiato.net/r/john-waynes-name-may-be-removed-from-orange-county-airport-actors-son-responds",
+   "item": {
+    "title": "نام جان وین پس از پنجاه سال از فرودگاه اورنج کانتی برداشته می‌شود",
+    "summary": "میراث جان وین به یک فرودگاه وابسته نیست",
+    "link": "https://vigiato.net/r/john-waynes-name-may-be-removed-from-orange-county-airport-actors-son-responds"
+   },
+   "ts": 1796044679
   }
  }
 }
