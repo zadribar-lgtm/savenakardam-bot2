@@ -1222,7 +1222,12 @@
   "https://vigiato.net/r/its-just-a-game-female-streamers-criticize-gta-vi-streamer-who-had-fun-and-caused-mayhem-in-the-streets",
   "https://www.zoomg.ir/game-news/420814-fans-archive-bioware-blog-history/",
   "https://www.zoomg.ir/tech-news/420811-burned-rtx-5090-sold-japan/",
-  "https://vigiato.net/r/uk-youtuber-is-being-sued-for-nearly-200-million-by-build-a-rocket-boy-over-mindseyes-failure"
+  "https://vigiato.net/r/uk-youtuber-is-being-sued-for-nearly-200-million-by-build-a-rocket-boy-over-mindseyes-failure",
+  "https://www.zoomg.ir/zoomg-news/420813-podg-zoomg-gaming-podcast-episode-68/",
+  "https://www.zoomg.ir/pr/420806-digikala-sony-gift-reportage/",
+  "https://vigiato.net/r/street-fighter-2026-movie-review",
+  "https://vigiato.net/r/yes-different-weather-effects-make-it-harder-to-pilot-aircraft-in-gta-6",
+  "https://vigiato.net/r/no-mans-sky-on-ps5-to-get-qssr-developers-promised-a-colossal-difference-in-graphics"
  ],
  "pending": {
   "ea221d60": {
@@ -2781,6 +2786,51 @@
     "link": "https://vigiato.net/r/uk-youtuber-is-being-sued-for-nearly-200-million-by-build-a-rocket-boy-over-mindseyes-failure"
    },
    "ts": 1796053392
+  },
+  "db5b7307": {
+   "text": "🎮 پادجی | درک دقیق‌تر جایگاه بسیار مهم جی‌تی‌ای 6 در صنعت ویدیوگیم\n\nراک‌استار انقدر با GTA 6 بدنه‌ی صنعت بازی را لرزانده که جایگاه آن بین بازی‌سازها حتی فراتر از جایگاه بوگاتی یا هر خودروساز باشکوه در صنعت اتومبیل است.\n\n🔗 منبع: https://www.zoomg.ir/zoomg-news/420813-podg-zoomg-gaming-podcast-episode-68/",
+   "item": {
+    "title": "پادجی | درک دقیق‌تر جایگاه بسیار مهم جی‌تی‌ای 6 در صنعت ویدیوگیم",
+    "summary": "راک‌استار انقدر با GTA 6 بدنه‌ی صنعت بازی را لرزانده که جایگاه آن بین بازی‌سازها حتی فراتر از جایگاه بوگاتی یا هر خودروساز باشکوه در صنعت اتومبیل است.",
+    "link": "https://www.zoomg.ir/zoomg-news/420813-podg-zoomg-gaming-podcast-episode-68/"
+   },
+   "ts": 1796056815
+  },
+  "257b8471": {
+   "text": "🎮 ردیم گیفت کارت روی اکانت پلی استیشن و رفع خطاهای رایج - دیجی کالا\n\nشما برای استفاده از اعتبار گیفت کارت پلی‌استیشن، ابتدا باید کد آن را روی اکانت PSN خود ردیم (Redeem) کنید.\n\n🔗 منبع: https://www.zoomg.ir/pr/420806-digikala-sony-gift-reportage/",
+   "item": {
+    "title": "ردیم گیفت کارت روی اکانت پلی استیشن و رفع خطاهای رایج - دیجی کالا",
+    "summary": "شما برای استفاده از اعتبار گیفت کارت پلی‌استیشن، ابتدا باید کد آن را روی اکانت PSN خود ردیم (Redeem) کنید.",
+    "link": "https://www.zoomg.ir/pr/420806-digikala-sony-gift-reportage/"
+   },
+   "ts": 1796056816
+  },
+  "fb1b48e9": {
+   "text": "🎮 نقد فیلم Street Fighter؛ یک مشت نوستالژی در میدان مبارزه\n\nرفت و برگشت بین هیجان و بی حوصلگی\n\n🔗 منبع: https://vigiato.net/r/street-fighter-2026-movie-review",
+   "item": {
+    "title": "نقد فیلم Street Fighter؛ یک مشت نوستالژی در میدان مبارزه",
+    "summary": "رفت و برگشت بین هیجان و بی حوصلگی",
+    "link": "https://vigiato.net/r/street-fighter-2026-movie-review"
+   },
+   "ts": 1796056818
+  },
+  "7a0a056c": {
+   "text": "🎮 شرایط آب‌وهوایی کنترل هواپیماها را در GTA 6 دشوارتر می‌کند\n\nشاهکارهای این بازی پایان ندارند!\n\n🔗 منبع: https://vigiato.net/r/yes-different-weather-effects-make-it-harder-to-pilot-aircraft-in-gta-6",
+   "item": {
+    "title": "شرایط آب‌وهوایی کنترل هواپیماها را در GTA 6 دشوارتر می‌کند",
+    "summary": "شاهکارهای این بازی پایان ندارند!",
+    "link": "https://vigiato.net/r/yes-different-weather-effects-make-it-harder-to-pilot-aircraft-in-gta-6"
+   },
+   "ts": 1796056819
+  },
+  "63a3b942": {
+   "text": "🎮 کیفیت گرافیکی No Man’s Sky روی پلی استیشن ۵ به‌طور چشمگیری بهبود می‌یابد\n\nفناوری QSSR جایگزین FSR می‌شود و وضوح تصویر بازی را ارتقا می‌دهد\n\n🔗 منبع: https://vigiato.net/r/no-mans-sky-on-ps5-to-get-qssr-developers-promised-a-colossal-difference-in-graphics",
+   "item": {
+    "title": "کیفیت گرافیکی No Man’s Sky روی پلی استیشن ۵ به‌طور چشمگیری بهبود می‌یابد",
+    "summary": "فناوری QSSR جایگزین FSR می‌شود و وضوح تصویر بازی را ارتقا می‌دهد",
+    "link": "https://vigiato.net/r/no-mans-sky-on-ps5-to-get-qssr-developers-promised-a-colossal-difference-in-graphics"
+   },
+   "ts": 1796056821
   }
  }
 }
