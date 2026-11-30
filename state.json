@@ -1237,18 +1237,10 @@
   "https://vigiato.net/r/warhammer-survivors-mobile-game-review",
   "https://www.zoomg.ir/game-news/420821-witcher-4-dev-praises-gta-6/",
   "https://www.zoomg.ir/game-news/420823-gta-6-sideways-expansion-plans/",
-  "https://www.zoomg.ir/movie-tv-show-review/420739-steps-animation-review/"
+  "https://www.zoomg.ir/movie-tv-show-review/420739-steps-animation-review/",
+  "https://www.zoomg.ir/game-news/420822-arc-raiders-ceasefire-pve-mode/"
  ],
  "pending": {
-  "b04ef286": {
-   "text": "🎮 مادسازها بخش چندنفره را به پورت غیررسمی GTA 6 آوردند\n\nجامعه‌ی مادسازها تنها یک هفته پس از عرضه‌ی GTA 6 روی کنسول‌ها، بخش چندنفره را به پورت غیررسمی کامپیوتر اضافه کردند.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420721-modders-multiplayer-gta-6-pc/",
-   "item": {
-    "title": "مادسازها بخش چندنفره را به پورت غیررسمی GTA 6 آوردند",
-    "summary": "جامعه‌ی مادسازها تنها یک هفته پس از عرضه‌ی GTA 6 روی کنسول‌ها، بخش چندنفره را به پورت غیررسمی کامپیوتر اضافه کردند.",
-    "link": "https://www.zoomg.ir/game-news/420721-modders-multiplayer-gta-6-pc/"
-   },
-   "ts": 1795816896
-  },
   "c923695b": {
    "text": "🎮 دنباله فیلم How the Grinch Stole Christmas با بازی جیم کری ساخته می‌شود\n\nران هاوارد از آغاز نگارش فیلمنامه قسمت دوم فیلم How the Grinch Stole Christmas و مذاکره برای بازگشت جیم کری خبر داد.\n\n🔗 منبع: https://www.zoomg.ir/cinema-news/420722-grinch-sequel-jim-carrey/",
    "item": {
@@ -2742,6 +2734,15 @@
     "link": "https://www.zoomg.ir/movie-tv-show-review/420739-steps-animation-review/"
    },
    "ts": 1796073211
+  },
+  "d10bb273": {
+   "text": "🎮 حالت PvE بازی Arc Raiders برای همیشه در دسترس باقی می‌ماند\n\nاستودیوی امبارک حالت PvE را در قالب مکانیسم جدید Ceasefire به‌صورت دائمی به بازی شوتر Arc Raiders اضافه می‌کند.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420822-arc-raiders-ceasefire-pve-mode/",
+   "item": {
+    "title": "حالت PvE بازی Arc Raiders برای همیشه در دسترس باقی می‌ماند",
+    "summary": "استودیوی امبارک حالت PvE را در قالب مکانیسم جدید Ceasefire به‌صورت دائمی به بازی شوتر Arc Raiders اضافه می‌کند.",
+    "link": "https://www.zoomg.ir/game-news/420822-arc-raiders-ceasefire-pve-mode/"
+   },
+   "ts": 1796076573
   }
  }
 }
