@@ -1433,36 +1433,12 @@
   "https://vigiato.net/r/luis-enrique-claims-he-finished-gta-6-in-one-week",
   "https://vigiato.net/r/activision-methodical-games-next-halo-development-studio",
   "https://vigiato.net/r/marvel-iron-man-trailer",
-  "https://vigiato.net/r/becoming-saint-mobile-game-review"
+  "https://vigiato.net/r/becoming-saint-mobile-game-review",
+  "https://www.zoomg.ir/cinema-news/420937-sonic-angry-birds-3-poster/",
+  "https://www.zoomg.ir/cinema-news/420936-hans-zimmer-exits-james-bond/",
+  "https://www.zoomg.ir/game-news/420935-gta-6-surpasses-5-billion/"
  ],
  "pending": {
-  "90886a5b": {
-   "text": "🎮 محتوای اضافی بازی GTA 6 احتمالا با سرعت بالایی منتشر می‌شود\n\nراک‌استار گیمز با بهره‌گیری از زیرساخت‌های فنی توسعه‌یافته قصد دارد محتوای جدید بازی GTA 6 را با سرعت بیشتری عرضه کند.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420823-gta-6-sideways-expansion-plans/",
-   "item": {
-    "title": "محتوای اضافی بازی GTA 6 احتمالا با سرعت بالایی منتشر می‌شود",
-    "summary": "راک‌استار گیمز با بهره‌گیری از زیرساخت‌های فنی توسعه‌یافته قصد دارد محتوای جدید بازی GTA 6 را با سرعت بیشتری عرضه کند.",
-    "link": "https://www.zoomg.ir/game-news/420823-gta-6-sideways-expansion-plans/"
-   },
-   "ts": 1796073209
-  },
-  "ac3b1b64": {
-   "text": "🎮 نقد انیمیشن خواهران ناتنی (Steps) | وقتی سیندرلا به کفش اش فکر نمی‌‌ کند\n\nخواهران ناتنی با تغییر زاویه دید از سیندرلا به لیلیث و مارگو، جهانی خاکستری می‌سازد و مرزبندی سنتی خیر و شر را دگرگون می‌کند. همراه زومجی باشید.\n\n🔗 منبع: https://www.zoomg.ir/movie-tv-show-review/420739-steps-animation-review/",
-   "item": {
-    "title": "نقد انیمیشن خواهران ناتنی (Steps) | وقتی سیندرلا به کفش اش فکر نمی‌‌ کند",
-    "summary": "خواهران ناتنی با تغییر زاویه دید از سیندرلا به لیلیث و مارگو، جهانی خاکستری می‌سازد و مرزبندی سنتی خیر و شر را دگرگون می‌کند. همراه زومجی باشید.",
-    "link": "https://www.zoomg.ir/movie-tv-show-review/420739-steps-animation-review/"
-   },
-   "ts": 1796073211
-  },
-  "d10bb273": {
-   "text": "🎮 حالت PvE بازی Arc Raiders برای همیشه در دسترس باقی می‌ماند\n\nاستودیوی امبارک حالت PvE را در قالب مکانیسم جدید Ceasefire به‌صورت دائمی به بازی شوتر Arc Raiders اضافه می‌کند.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420822-arc-raiders-ceasefire-pve-mode/",
-   "item": {
-    "title": "حالت PvE بازی Arc Raiders برای همیشه در دسترس باقی می‌ماند",
-    "summary": "استودیوی امبارک حالت PvE را در قالب مکانیسم جدید Ceasefire به‌صورت دائمی به بازی شوتر Arc Raiders اضافه می‌کند.",
-    "link": "https://www.zoomg.ir/game-news/420822-arc-raiders-ceasefire-pve-mode/"
-   },
-   "ts": 1796076573
-  },
   "c1f628b3": {
    "text": "🎮 اولین تریلر فیلم Star Wars: Starfighter با بازی رایان گاسلینگ منتشر شد\n\nروزی روزگاری در سرزمین‌های بسیار دور\n\n🔗 منبع: https://vigiato.net/r/star-wars-starfighter-new-trailer",
    "item": {
@@ -3217,6 +3193,33 @@
     "link": "https://vigiato.net/r/becoming-saint-mobile-game-review"
    },
    "ts": 1796330289
+  },
+  "5692bd7c": {
+   "text": "🎮 پوستر سونیک در انیمیشن Angry Birds 3 منتشر شد\n\nپوستر جدید Angry Birds 3 از حضور سونیک در این انیمیشن پرده برداشت.\n\n🔗 منبع: https://www.zoomg.ir/cinema-news/420937-sonic-angry-birds-3-poster/",
+   "item": {
+    "title": "پوستر سونیک در انیمیشن Angry Birds 3 منتشر شد",
+    "summary": "پوستر جدید Angry Birds 3 از حضور سونیک در این انیمیشن پرده برداشت.",
+    "link": "https://www.zoomg.ir/cinema-news/420937-sonic-angry-birds-3-poster/"
+   },
+   "ts": 1796336260
+  },
+  "45e3eaca": {
+   "text": "🎮 هانس زیمر از ساخت موسیقی فیلم جدید جیمز باند انصراف داد\n\nهانس زیمر رسما اعلام کرد که وظیفه‌ی آهنگسازی فیلم جدید جیمز باند به کارگردانی دنیس ویلنوو را بر عهده نخواهد گرفت.\n\n🔗 منبع: https://www.zoomg.ir/cinema-news/420936-hans-zimmer-exits-james-bond/",
+   "item": {
+    "title": "هانس زیمر از ساخت موسیقی فیلم جدید جیمز باند انصراف داد",
+    "summary": "هانس زیمر رسما اعلام کرد که وظیفه‌ی آهنگسازی فیلم جدید جیمز باند به کارگردانی دنیس ویلنوو را بر عهده نخواهد گرفت.",
+    "link": "https://www.zoomg.ir/cinema-news/420936-hans-zimmer-exits-james-bond/"
+   },
+   "ts": 1796336261
+  },
+  "5577ea2e": {
+   "text": "🎮 درآمد بازی GTA 6 از پنج میلیارد دلار عبور کرد\n\nدرآمد بازی GTA 6 طبق برآورد تحلیلگران بازار از پنج میلیارد دلار گذشت و بخش اعظم آن به کنسول سونی اختصاص یافت.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420935-gta-6-surpasses-5-billion/",
+   "item": {
+    "title": "درآمد بازی GTA 6 از پنج میلیارد دلار عبور کرد",
+    "summary": "درآمد بازی GTA 6 طبق برآورد تحلیلگران بازار از پنج میلیارد دلار گذشت و بخش اعظم آن به کنسول سونی اختصاص یافت.",
+    "link": "https://www.zoomg.ir/game-news/420935-gta-6-surpasses-5-billion/"
+   },
+   "ts": 1796336262
   }
  }
 }
