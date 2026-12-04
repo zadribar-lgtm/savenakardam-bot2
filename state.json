@@ -1436,18 +1436,10 @@
   "https://vigiato.net/r/becoming-saint-mobile-game-review",
   "https://www.zoomg.ir/cinema-news/420937-sonic-angry-birds-3-poster/",
   "https://www.zoomg.ir/cinema-news/420936-hans-zimmer-exits-james-bond/",
-  "https://www.zoomg.ir/game-news/420935-gta-6-surpasses-5-billion/"
+  "https://www.zoomg.ir/game-news/420935-gta-6-surpasses-5-billion/",
+  "https://www.zoomg.ir/game-news/420938-divinity-choices-consequences-larian-studios/"
  ],
  "pending": {
-  "4729bd7c": {
-   "text": "🎮 سازنده Lords of the Fallen 2: بازی ما شبیه آثار فرام‌سافتور نیست\n\nمدیر خلاقیت CI Games بر هویت مستقل بازی تأکید کرد\n\n🔗 منبع: https://vigiato.net/r/lords-of-the-fallen-2-lead-says-were-not-fromsoftware-as-fans-make-dark-souls-comparisons-love-them-but-were-making-our-own-thing",
-   "item": {
-    "title": "سازنده Lords of the Fallen 2: بازی ما شبیه آثار فرام‌سافتور نیست",
-    "summary": "مدیر خلاقیت CI Games بر هویت مستقل بازی تأکید کرد",
-    "link": "https://vigiato.net/r/lords-of-the-fallen-2-lead-says-were-not-fromsoftware-as-fans-make-dark-souls-comparisons-love-them-but-were-making-our-own-thing"
-   },
-   "ts": 1796096338
-  },
   "1343bb11": {
    "text": "🎮 هیدئو کوجیما از احتمال قرار دادن پوشک در نسخه‌ی ویژه‌ی OD گفت\n\nهیدئو کوجیما، کارگردان نامدار ژاپنی، فاش کرد که عرضه‌ی پوشک همراه نسخه‌ی ویژه‌ی بازی ترسناک جدید خود یعنی OD را بررسی کرده است.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420826-kojima-considers-diapers-for-od/",
    "item": {
@@ -3211,6 +3203,15 @@
     "link": "https://www.zoomg.ir/game-news/420935-gta-6-surpasses-5-billion/"
    },
    "ts": 1796336262
+  },
+  "1418c60a": {
+   "text": "🎮 لاریان: Baldur’s Gate 3 در مقایسه با Divinity خطی به نظر می‌رسد\n\nکارگردان استودیوی لاریان مدعی شد آزادی عمل و گستردگی انتخاب‌ها در نسخه جدید Divinity اثر قبلی آن‌ها یعنی Baldur's Gate 3 را خطی جلوه می‌دهد.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420938-divinity-choices-consequences-larian-studios/",
+   "item": {
+    "title": "لاریان: Baldur’s Gate 3 در مقایسه با Divinity خطی به نظر می‌رسد",
+    "summary": "کارگردان استودیوی لاریان مدعی شد آزادی عمل و گستردگی انتخاب‌ها در نسخه جدید Divinity اثر قبلی آن‌ها یعنی Baldur's Gate 3 را خطی جلوه می‌دهد.",
+    "link": "https://www.zoomg.ir/game-news/420938-divinity-choices-consequences-larian-studios/"
+   },
+   "ts": 1796355634
   }
  }
 }
