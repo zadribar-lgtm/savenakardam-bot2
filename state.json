@@ -1494,7 +1494,9 @@
   "https://vigiato.net/r/%d8%a8%d8%b1%d8%b1%d8%b3%db%8c-%d8%a8%d8%a7%d8%b2%db%8c-%d9%85%d9%88%d8%a8%d8%a7%db%8c%d9%84%db%8c-voodoo-detective-%da%a9%d8%a7%d8%b1%d8%a2%da%af%d8%a7%d9%87-%da%86%d9%88%d8%a8%db%8c-%d9%88-%d9%85",
   "https://www.zoomg.ir/cinema-news/420970-lily-collins-audrey-hepburn-golightly/",
   "https://www.zoomg.ir/game-news/420969-gta-6-live-music-tga/",
-  "https://www.zoomg.ir/game-news/420968-enrique-gta-6-psg-comments/"
+  "https://www.zoomg.ir/game-news/420968-enrique-gta-6-psg-comments/",
+  "https://www.zoomg.ir/game-news/420972-fortnite-captain-x-drake-reveal/",
+  "https://www.zoomg.ir/game-news/420971-free-play-days-fallout-diablo/"
  ],
  "pending": {
   "c904a152": {
@@ -3242,6 +3244,24 @@
     "link": "https://www.zoomg.ir/game-news/420968-enrique-gta-6-psg-comments/"
    },
    "ts": 1796413317
+  },
+  "c0af3d99": {
+   "text": "🎮 هویت واقعی کاپیتان ایکس در بازی فورتنایت مشخص شد\n\nهویت واقعی شخصیت کاپیتان ایکس در بازی فورتنایت مشخص شد.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420972-fortnite-captain-x-drake-reveal/",
+   "item": {
+    "title": "هویت واقعی کاپیتان ایکس در بازی فورتنایت مشخص شد",
+    "summary": "هویت واقعی شخصیت کاپیتان ایکس در بازی فورتنایت مشخص شد.",
+    "link": "https://www.zoomg.ir/game-news/420972-fortnite-captain-x-drake-reveal/"
+   },
+   "ts": 1796416165
+  },
+  "eff22653": {
+   "text": "🎮 چهار بازی ایکس باکس بدون نیاز به گیم پس، رایگان شدند\n\nمایکروسافت امکان تجربه رایگان چهار اثر برجسته از جمله بازی‌های بتسدا و بلیزارد را بدون نیاز به اشتراک فعال فراهم کرد.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420971-free-play-days-fallout-diablo/",
+   "item": {
+    "title": "چهار بازی ایکس باکس بدون نیاز به گیم پس، رایگان شدند",
+    "summary": "مایکروسافت امکان تجربه رایگان چهار اثر برجسته از جمله بازی‌های بتسدا و بلیزارد را بدون نیاز به اشتراک فعال فراهم کرد.",
+    "link": "https://www.zoomg.ir/game-news/420971-free-play-days-fallout-diablo/"
+   },
+   "ts": 1796416166
   }
  }
 }
