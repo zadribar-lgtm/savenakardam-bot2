@@ -1457,7 +1457,10 @@
   "https://vigiato.net/r/hans-zimmer-on-scoring-dune-part-three-harry-potter-and-why-his-emotional-journey-is-just-getting-started",
   "https://vigiato.net/r/dispatch-season-2-officially-is-in-development",
   "https://vigiato.net/r/senators-demand-nvidia-boss-explain-ai-giants-china-ties",
-  "https://vigiato.net/r/silo-series-introduction"
+  "https://vigiato.net/r/silo-series-introduction",
+  "https://www.zoomg.ir/game-news/420949-waltz-and-jam-launch-trailer/",
+  "https://vigiato.net/r/star-wars-episode-10-casting-reportedly-underway-several-young-actors-are-already-in-the-mix",
+  "https://vigiato.net/r/10-movies-that-fans-of-red-dead-redemption-2-should-watch"
  ],
  "pending": {
   "25e3fefd": {
@@ -3205,6 +3208,33 @@
     "link": "https://vigiato.net/r/silo-series-introduction"
    },
    "ts": 1796380099
+  },
+  "abce6a76": {
+   "text": "🎮 بازی اکشن پلتفرمر Waltz and Jam منتشر شد؛ تریلر زمان عرضه\n\nبازی دست‌ساز اکشن ماجراجویی Waltz and Jam هم‌زمان با رونمایی از تریلر زمان عرضه، برای کنسول‌ها و کامپیوترهای شخصی منتشر شد.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420949-waltz-and-jam-launch-trailer/",
+   "item": {
+    "title": "بازی اکشن پلتفرمر Waltz and Jam منتشر شد؛ تریلر زمان عرضه",
+    "summary": "بازی دست‌ساز اکشن ماجراجویی Waltz and Jam هم‌زمان با رونمایی از تریلر زمان عرضه، برای کنسول‌ها و کامپیوترهای شخصی منتشر شد.",
+    "link": "https://www.zoomg.ir/game-news/420949-waltz-and-jam-launch-trailer/"
+   },
+   "ts": 1796383541
+  },
+  "fccbb210": {
+   "text": "🎮 پروسه انتخاب بازیگران قسمت دهم فیلم Star Wars آغاز شده است\n\nیک زن، یک مرد و هردو در دهه سوم زندگی به‌سر ببرند\n\n🔗 منبع: https://vigiato.net/r/star-wars-episode-10-casting-reportedly-underway-several-young-actors-are-already-in-the-mix",
+   "item": {
+    "title": "پروسه انتخاب بازیگران قسمت دهم فیلم Star Wars آغاز شده است",
+    "summary": "یک زن، یک مرد و هردو در دهه سوم زندگی به‌سر ببرند",
+    "link": "https://vigiato.net/r/star-wars-episode-10-casting-reportedly-underway-several-young-actors-are-already-in-the-mix"
+   },
+   "ts": 1796383542
+  },
+  "67d6d8fb": {
+   "text": "🎮 ۱۰ فیلم که طرفداران بازی Red Dead Redemption 2 باید آن‌ها را تماشا کنند\n\nاز قطارهای وحشی تا انتقام‌های خونین؛ راهنمای سینمایی برای بازگشت به غرب وحشی\n\n🔗 منبع: https://vigiato.net/r/10-movies-that-fans-of-red-dead-redemption-2-should-watch",
+   "item": {
+    "title": "۱۰ فیلم که طرفداران بازی Red Dead Redemption 2 باید آن‌ها را تماشا کنند",
+    "summary": "از قطارهای وحشی تا انتقام‌های خونین؛ راهنمای سینمایی برای بازگشت به غرب وحشی",
+    "link": "https://vigiato.net/r/10-movies-that-fans-of-red-dead-redemption-2-should-watch"
+   },
+   "ts": 1796383544
   }
  }
 }
