@@ -1460,7 +1460,10 @@
   "https://vigiato.net/r/silo-series-introduction",
   "https://www.zoomg.ir/game-news/420949-waltz-and-jam-launch-trailer/",
   "https://vigiato.net/r/star-wars-episode-10-casting-reportedly-underway-several-young-actors-are-already-in-the-mix",
-  "https://vigiato.net/r/10-movies-that-fans-of-red-dead-redemption-2-should-watch"
+  "https://vigiato.net/r/10-movies-that-fans-of-red-dead-redemption-2-should-watch",
+  "https://www.zoomg.ir/cinema-news/420951-kane-parsons-a24-deal/",
+  "https://www.zoomg.ir/game-news/420950-atomic-heart-the-cube-teaser/",
+  "https://vigiato.net/r/sony-opens-refurbished-ps5-slim-model-bundles-for-pre-order-as-console-demand-soars"
  ],
  "pending": {
   "25e3fefd": {
@@ -3235,6 +3238,33 @@
     "link": "https://vigiato.net/r/10-movies-that-fans-of-red-dead-redemption-2-should-watch"
    },
    "ts": 1796383544
+  },
+  "541d0246": {
+   "text": "🎮 کارگردان Backrooms قراردادی ۳۰ میلیون دلاری برای دنباله آن امضا می‌کند\n\nکین پارسونز، خالق ویدیوهای اینترنتی بک‌رومز، قراردادی چند ده‌میلیون دلاری برای ساخت آثار سینمایی و تلویزیونی با A24 منعقد کرد.\n\n🔗 منبع: https://www.zoomg.ir/cinema-news/420951-kane-parsons-a24-deal/",
+   "item": {
+    "title": "کارگردان Backrooms قراردادی ۳۰ میلیون دلاری برای دنباله آن امضا می‌کند",
+    "summary": "کین پارسونز، خالق ویدیوهای اینترنتی بک‌رومز، قراردادی چند ده‌میلیون دلاری برای ساخت آثار سینمایی و تلویزیونی با A24 منعقد کرد.",
+    "link": "https://www.zoomg.ir/cinema-news/420951-kane-parsons-a24-deal/"
+   },
+   "ts": 1796387303
+  },
+  "20a4c89c": {
+   "text": "🎮 نمایش موجودی عجیب در تریلر جدید بازی Atomic Heart: The Cube\n\nتیزر جدید بسته الحاقی Atomic Heart: The Cube با نمایش هیولایی عجیب و جلوه‌های محیطی خیره‌کننده رونمایی شد.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420950-atomic-heart-the-cube-teaser/",
+   "item": {
+    "title": "نمایش موجودی عجیب در تریلر جدید بازی Atomic Heart: The Cube",
+    "summary": "تیزر جدید بسته الحاقی Atomic Heart: The Cube با نمایش هیولایی عجیب و جلوه‌های محیطی خیره‌کننده رونمایی شد.",
+    "link": "https://www.zoomg.ir/game-news/420950-atomic-heart-the-cube-teaser/"
+   },
+   "ts": 1796387304
+  },
+  "6d43bb30": {
+   "text": "🎮 سونی در پی افزایش تقاضا به اجبار پیش‌فروش پلی‌استیشن ۵ تعمیرشده را آغاز می‌کند\n\nریفربیشد فروشی سونی پس از انتشار بازی گینسی راکستار\n\n🔗 منبع: https://vigiato.net/r/sony-opens-refurbished-ps5-slim-model-bundles-for-pre-order-as-console-demand-soars",
+   "item": {
+    "title": "سونی در پی افزایش تقاضا به اجبار پیش‌فروش پلی‌استیشن ۵ تعمیرشده را آغاز می‌کند",
+    "summary": "ریفربیشد فروشی سونی پس از انتشار بازی گینسی راکستار",
+    "link": "https://vigiato.net/r/sony-opens-refurbished-ps5-slim-model-bundles-for-pre-order-as-console-demand-soars"
+   },
+   "ts": 1796387306
   }
  }
 }
