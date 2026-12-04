@@ -1484,7 +1484,12 @@
   "https://www.zoomg.ir/cinema-news/420964-doom-breaker-anime-adaptation-announced/",
   "https://vigiato.net/r/critical-role-is-making-a-live-action-movie-now",
   "https://vigiato.net/r/helldivers-2-and-dune-collab-finally-announced-with-a-warbond-adding-a-new-weapon-skin-and-more-just-in-time-for-dune-3",
-  "https://vigiato.net/r/baldurs-gate-3-the-most-perfect-video-game-representation-of-dd-wizards-of-the-coast-boss-teases-announcements-in-the-not-too-distant-future"
+  "https://vigiato.net/r/baldurs-gate-3-the-most-perfect-video-game-representation-of-dd-wizards-of-the-coast-boss-teases-announcements-in-the-not-too-distant-future",
+  "https://www.zoomg.ir/game-articles/420957-whiteout-survival-mobile-game/",
+  "https://www.zoomg.ir/cinema-news/420966-panic-carefully-teaser-trailer-released/",
+  "https://www.zoomg.ir/game-news/420965-gran-turismo-7-best-seller/",
+  "https://vigiato.net/r/rockstars-rob-nelson-on-how-gta-6-makes-money-matter-more-than-gta-5-and-red-dead-redemption-2-ever-did",
+  "https://vigiato.net/r/darkshaper-caesar-a-stealth-action-game-set-in-supernatural-ancient-rome-announced-for-pc"
  ],
  "pending": {
   "da103b75": {
@@ -3223,6 +3228,51 @@
     "link": "https://vigiato.net/r/baldurs-gate-3-the-most-perfect-video-game-representation-of-dd-wizards-of-the-coast-boss-teases-announcements-in-the-not-too-distant-future"
    },
    "ts": 1796402531
+  },
+  "0fbbce7e": {
+   "text": "🎮 معرفی بازی موبایل Whiteout Survival | بقا در سرمای استخوان‌سوز\n\nدر سرمای کشنده Whiteout Survival، فرماندهی هوشمند و مدیریت دقیق منابع، بقا را رقم می‌زند.\n\n🔗 منبع: https://www.zoomg.ir/game-articles/420957-whiteout-survival-mobile-game/",
+   "item": {
+    "title": "معرفی بازی موبایل Whiteout Survival | بقا در سرمای استخوان‌سوز",
+    "summary": "در سرمای کشنده Whiteout Survival، فرماندهی هوشمند و مدیریت دقیق منابع، بقا را رقم می‌زند.",
+    "link": "https://www.zoomg.ir/game-articles/420957-whiteout-survival-mobile-game/"
+   },
+   "ts": 1796405889
+  },
+  "48aa09ab": {
+   "text": "🎮 اولین تریلر فیلم Panic Carefully منتشر شد؛ اثر جدید خالق Mr. Robot\n\nوارنر برادرز نخستین تریلر فیلم سایبری و رازآلود Panic Carefully به کارگردانی سم اسماعیل را منتشر کرد.\n\n🔗 منبع: https://www.zoomg.ir/cinema-news/420966-panic-carefully-teaser-trailer-released/",
+   "item": {
+    "title": "اولین تریلر فیلم Panic Carefully منتشر شد؛ اثر جدید خالق Mr. Robot",
+    "summary": "وارنر برادرز نخستین تریلر فیلم سایبری و رازآلود Panic Carefully به کارگردانی سم اسماعیل را منتشر کرد.",
+    "link": "https://www.zoomg.ir/cinema-news/420966-panic-carefully-teaser-trailer-released/"
+   },
+   "ts": 1796405890
+  },
+  "077a99cb": {
+   "text": "🎮 Gran Turismo 7 پرفروش‌ترین بازی تاریخ این مجموعه شد\n\nخالق مجموعه گرن توریسمو اعلام کرد Gran Turismo 7 با پشت سر گذاشتن نسخه سوم، پرفروش‌ترین بازی کل تاریخ این فرانچایز شده است.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420965-gran-turismo-7-best-seller/",
+   "item": {
+    "title": "Gran Turismo 7 پرفروش‌ترین بازی تاریخ این مجموعه شد",
+    "summary": "خالق مجموعه گرن توریسمو اعلام کرد Gran Turismo 7 با پشت سر گذاشتن نسخه سوم، پرفروش‌ترین بازی کل تاریخ این فرانچایز شده است.",
+    "link": "https://www.zoomg.ir/game-news/420965-gran-turismo-7-best-seller/"
+   },
+   "ts": 1796405892
+  },
+  "1c3fd6ad": {
+   "text": "🎮 راکستار می‌خواهد پول در GTA 6 اهمیت بیشتری از GTA 5 و رد دد ۲ داشته باشد\n\nکسب درآمد در نسخه جدید مستقیما با داستان جیسون و لوسیا و رویای آن‌ها برای فرار از وایس سیتی گره خورده\n\n🔗 منبع: https://vigiato.net/r/rockstars-rob-nelson-on-how-gta-6-makes-money-matter-more-than-gta-5-and-red-dead-redemption-2-ever-did",
+   "item": {
+    "title": "راکستار می‌خواهد پول در GTA 6 اهمیت بیشتری از GTA 5 و رد دد ۲ داشته باشد",
+    "summary": "کسب درآمد در نسخه جدید مستقیما با داستان جیسون و لوسیا و رویای آن‌ها برای فرار از وایس سیتی گره خورده",
+    "link": "https://vigiato.net/r/rockstars-rob-nelson-on-how-gta-6-makes-money-matter-more-than-gta-5-and-red-dead-redemption-2-ever-did"
+   },
+   "ts": 1796405893
+  },
+  "9bb881e8": {
+   "text": "🎮 بازی Darkshaper Caesar معرفی شد\n\nاین اثر در سه‌ماهه پایانی سال ۲۰۲۷ به‌صورت دسترسی زودهنگام برای رایانه‌های شخصی منتشر می‌شود\n\n🔗 منبع: https://vigiato.net/r/darkshaper-caesar-a-stealth-action-game-set-in-supernatural-ancient-rome-announced-for-pc",
+   "item": {
+    "title": "بازی Darkshaper Caesar  معرفی شد",
+    "summary": "این اثر در سه‌ماهه پایانی سال ۲۰۲۷ به‌صورت دسترسی زودهنگام برای رایانه‌های شخصی منتشر می‌شود",
+    "link": "https://vigiato.net/r/darkshaper-caesar-a-stealth-action-game-set-in-supernatural-ancient-rome-announced-for-pc"
+   },
+   "ts": 1796405895
   }
  }
 }
