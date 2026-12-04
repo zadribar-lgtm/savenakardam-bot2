@@ -1447,7 +1447,11 @@
   "https://www.zoomg.ir/game-news/420942-fourteen-years-of-flames-announced/",
   "https://vigiato.net/r/gta-6-pc-port-dev-allegedly-arrested-in-600000-case",
   "https://vigiato.net/r/xbox-is-not-shutting-down-halo-studios",
-  "https://vigiato.net/r/skydance-prepares-for-up-to-8000-layoffs-following-warner-bros-merger"
+  "https://vigiato.net/r/skydance-prepares-for-up-to-8000-layoffs-following-warner-bros-merger",
+  "https://www.zoomg.ir/game-news/420946-xbox-gamerscore-achievement-rules-update/",
+  "https://www.zoomg.ir/game-news/420955-dispatch-season-2-officially-confirmed/",
+  "https://www.zoomg.ir/cinema-news/420945-skydance-layoffs-warner-bros-paramount/",
+  "https://vigiato.net/r/iron-man-gameplay-showcase-announced-for-next-year"
  ],
  "pending": {
   "81af55e9": {
@@ -3195,6 +3199,42 @@
     "link": "https://vigiato.net/r/skydance-prepares-for-up-to-8000-layoffs-following-warner-bros-merger"
    },
    "ts": 1796371968
+  },
+  "d3d4eb85": {
+   "text": "🎮 قوانین جدید مایکروسافت برای مقابله با تقلب در کسب گیمراسکور\n\nمایکروسافت سیاست‌های سخت‌گیرانه‌ای برای مقابله با سوءاستفاده از سیستم اچیومنت و جلوگیری از رشد بازی‌های بی‌کیفیت وضع کرد.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420946-xbox-gamerscore-achievement-rules-update/",
+   "item": {
+    "title": "قوانین جدید مایکروسافت برای مقابله با تقلب در کسب گیمراسکور",
+    "summary": "مایکروسافت سیاست‌های سخت‌گیرانه‌ای برای مقابله با سوءاستفاده از سیستم اچیومنت و جلوگیری از رشد بازی‌های بی‌کیفیت وضع کرد.",
+    "link": "https://www.zoomg.ir/game-news/420946-xbox-gamerscore-achievement-rules-update/"
+   },
+   "ts": 1796376092
+  },
+  "42d0701b": {
+   "text": "🎮 ساخت فصل دوم بازی تحسین‌شده Dispatch رسما تأیید شد\n\nاستودیوی ادهاک با حضور آرون پال، ساخت فصل دوم بازی Dispatch را پس از موفقیت‌های نسخه‌ی نخست رسما اعلام کرد.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420955-dispatch-season-2-officially-confirmed/",
+   "item": {
+    "title": "ساخت فصل دوم بازی تحسین‌شده Dispatch رسما تأیید شد",
+    "summary": "استودیوی ادهاک با حضور آرون پال، ساخت فصل دوم بازی Dispatch را پس از موفقیت‌های نسخه‌ی نخست رسما اعلام کرد.",
+    "link": "https://www.zoomg.ir/game-news/420955-dispatch-season-2-officially-confirmed/"
+   },
+   "ts": 1796376093
+  },
+  "8da348c3": {
+   "text": "🎮 احتمال اخراج تا ۸ هزار کارمند پس از ادغام اسکای‌دنس و وارنر\n\nگزارش‌های جدید نشان می‌دهند ادغام اسکای‌دنس با برادران وارنر و پارامونت ممکن است به اخراج تا ۵۰ درصد از نیروها در آمریکا و کانادا منجر شود.\n\n🔗 منبع: https://www.zoomg.ir/cinema-news/420945-skydance-layoffs-warner-bros-paramount/",
+   "item": {
+    "title": "احتمال اخراج تا ۸ هزار کارمند پس از ادغام اسکای‌دنس و وارنر",
+    "summary": "گزارش‌های جدید نشان می‌دهند ادغام اسکای‌دنس با برادران وارنر و پارامونت ممکن است به اخراج تا ۵۰ درصد از نیروها در آمریکا و کانادا منجر شود.",
+    "link": "https://www.zoomg.ir/cinema-news/420945-skydance-layoffs-warner-bros-paramount/"
+   },
+   "ts": 1796376095
+  },
+  "dd1788f4": {
+   "text": "🎮 تاریخ نخستین نمایش گیم‌پلی بازی Marvel’s Iron Man مشخص شد\n\nببینیم آیرون من دنیای ویدیوگیم مارول چه در چنته دارد!\n\n🔗 منبع: https://vigiato.net/r/iron-man-gameplay-showcase-announced-for-next-year",
+   "item": {
+    "title": "تاریخ نخستین نمایش گیم‌پلی بازی Marvel’s Iron Man مشخص شد",
+    "summary": "ببینیم آیرون من دنیای ویدیوگیم مارول چه در چنته دارد!",
+    "link": "https://vigiato.net/r/iron-man-gameplay-showcase-announced-for-next-year"
+   },
+   "ts": 1796376096
   }
  }
 }
