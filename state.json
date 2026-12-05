@@ -1508,7 +1508,11 @@
   "https://vigiato.net/r/gta-6-music-performance-in-the-game-awards-2026",
   "https://vigiato.net/r/spider-man-beyond-the-spider-verse-teaser-brand-new-day-miles-morales",
   "https://www.zoomg.ir/game-news/420979-gdc-survey-dev-layoffs-crisis/",
-  "https://www.zoomg.ir/game-news/420978-gta-6-national-library-france/"
+  "https://www.zoomg.ir/game-news/420978-gta-6-national-library-france/",
+  "https://www.zoomg.ir/game-news/420981-marvels-wolverine-update-adds-permadeath/",
+  "https://www.zoomg.ir/game-news/420980-iron-man-trailer-game-awards/",
+  "https://vigiato.net/r/soul-teaser-might-have-a-connection-to-judas",
+  "https://vigiato.net/r/youtube-demonetize-fully-ai-generated-music-subscription-royalties"
  ],
  "pending": {
   "21616dc9": {
@@ -3265,6 +3269,42 @@
     "link": "https://www.zoomg.ir/game-news/420978-gta-6-national-library-france/"
    },
    "ts": 1796451706
+  },
+  "df9a1e64": {
+   "text": "🎮 انتشار به‌روزرسانی بزرگ بازی Marvel's Wolverine با حالت مرگ دائمی و باس راش\n\nاستودیوی اینسامنیاک گیمز با انتشار به‌روزرسانی بزرگی برای Marvel's Wolverine، حالت دشوار مرگ دائمی، باس‌راش و قابلیت‌های رزمی تازه‌ای اضافه کرد.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420981-marvels-wolverine-update-adds-permadeath/",
+   "item": {
+    "title": "انتشار به‌روزرسانی بزرگ بازی Marvel's Wolverine با حالت مرگ دائمی و باس راش",
+    "summary": "استودیوی اینسامنیاک گیمز با انتشار به‌روزرسانی بزرگی برای Marvel's Wolverine، حالت دشوار مرگ دائمی، باس‌راش و قابلیت‌های رزمی تازه‌ای اضافه کرد.",
+    "link": "https://www.zoomg.ir/game-news/420981-marvels-wolverine-update-adds-permadeath/"
+   },
+   "ts": 1796456468
+  },
+  "e782f3c0": {
+   "text": "🎮 تریلر بازی Iron Man ابتدا قرار بود در گیم اواردز نمایش داده شود\n\nتریلر گیم‌پلی بازی Marvel's Iron Man قرار بود در The Game Awards رونمایی شود اما پس از افشاگری‌های اخیر، برنامه‌ی پخش تغییر کرد.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420980-iron-man-trailer-game-awards/",
+   "item": {
+    "title": "تریلر بازی Iron Man ابتدا قرار بود در گیم اواردز نمایش داده شود",
+    "summary": "تریلر گیم‌پلی بازی Marvel's Iron Man قرار بود در The Game Awards رونمایی شود اما پس از افشاگری‌های اخیر، برنامه‌ی پخش تغییر کرد.",
+    "link": "https://www.zoomg.ir/game-news/420980-iron-man-trailer-game-awards/"
+   },
+   "ts": 1796456469
+  },
+  "439e7800": {
+   "text": "🎮 تیزر مرموز جف کیلی احتمالا به بازی Judas ارتباط دارد\n\nآیا «روح» بازی جدید کیلی برای معرفی یک بازی جدید است؟\n\n🔗 منبع: https://vigiato.net/r/soul-teaser-might-have-a-connection-to-judas",
+   "item": {
+    "title": "تیزر مرموز جف کیلی احتمالا به بازی Judas ارتباط دارد",
+    "summary": "آیا «روح» بازی جدید کیلی برای معرفی یک بازی جدید است؟",
+    "link": "https://vigiato.net/r/soul-teaser-might-have-a-connection-to-judas"
+   },
+   "ts": 1796456471
+  },
+  "49f40a50": {
+   "text": "🎮 یوتیوب درآمد اشتراکی موسیقی‌های تولیدشده با هوش مصنوعی را قطع می‌کند\n\nیوتیوب قصد دارد آهنگ‌های کاملا تولیدشده با هوش مصنوعی را از سیستم تقسیم درآمد اشتراک Premium و Music خارج کند\n\n🔗 منبع: https://vigiato.net/r/youtube-demonetize-fully-ai-generated-music-subscription-royalties",
+   "item": {
+    "title": "یوتیوب درآمد اشتراکی موسیقی‌های تولیدشده با هوش مصنوعی را قطع می‌کند",
+    "summary": "یوتیوب قصد دارد آهنگ‌های کاملا تولیدشده با هوش مصنوعی را از سیستم تقسیم درآمد اشتراک Premium و Music خارج کند",
+    "link": "https://vigiato.net/r/youtube-demonetize-fully-ai-generated-music-subscription-royalties"
+   },
+   "ts": 1796456472
   }
  }
 }
