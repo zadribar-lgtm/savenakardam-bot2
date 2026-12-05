@@ -1535,7 +1535,11 @@
   "https://vigiato.net/r/marvels-iron-man-physical-release-confirmed-with-disc-inside-the-box",
   "https://www.zoomg.ir/cinema-news/420992-fallout-shelter-experiment-release-date/",
   "https://www.zoomg.ir/game-news/420991-marvels-iron-man-single-player-details/",
-  "https://vigiato.net/r/haraj-payan-fasl-release-date"
+  "https://vigiato.net/r/haraj-payan-fasl-release-date",
+  "https://www.zoomg.ir/game-news/420993-uk-loot-box-child-safeguards/",
+  "https://vigiato.net/r/russo-brothers-explain-marvel-movie-gap-do-you-like-this-personality",
+  "https://vigiato.net/r/dune-part-three-first-reactions",
+  "https://vigiato.net/r/yal-series-suspension-legal-issue"
  ],
  "pending": {
   "7a78f733": {
@@ -3328,6 +3332,42 @@
     "link": "https://vigiato.net/r/haraj-payan-fasl-release-date"
    },
    "ts": 1796476124
+  },
+  "90465e0d": {
+   "text": "🎮 ۴۵ درصد کودکان بریتانیایی لوت باکس خریداری می‌کنند\n\nدولت بریتانیا پس از انتشار آمار نگران‌کننده‌ی هزینه‌کرد کودکان در لوت‌باکس‌ها، طرحی چهارمحوری را برای افزایش نظارت بر شرکت‌های بازی‌سازی به اجرا گذاشت.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420993-uk-loot-box-child-safeguards/",
+   "item": {
+    "title": "۴۵ درصد کودکان بریتانیایی لوت باکس خریداری می‌کنند",
+    "summary": "دولت بریتانیا پس از انتشار آمار نگران‌کننده‌ی هزینه‌کرد کودکان در لوت‌باکس‌ها، طرحی چهارمحوری را برای افزایش نظارت بر شرکت‌های بازی‌سازی به اجرا گذاشت.",
+    "link": "https://www.zoomg.ir/game-news/420993-uk-loot-box-child-safeguards/"
+   },
+   "ts": 1796480002
+  },
+  "02cfae27": {
+   "text": "🎮 برادران روسو دلیل عدم اکران فیلم‌های مارول بین اونجرز دومزدی و Secret Wars را توضیح دادند\n\nداستان دو فیلم ارتباط مستقیم با یکدیگر دارند\n\n🔗 منبع: https://vigiato.net/r/russo-brothers-explain-marvel-movie-gap-do-you-like-this-personality",
+   "item": {
+    "title": "برادران روسو دلیل عدم اکران فیلم‌های مارول بین اونجرز دومزدی و Secret Wars را توضیح دادند",
+    "summary": "داستان دو فیلم ارتباط مستقیم با یکدیگر دارند",
+    "link": "https://vigiato.net/r/russo-brothers-explain-marvel-movie-gap-do-you-like-this-personality"
+   },
+   "ts": 1796480004
+  },
+  "64b035e1": {
+   "text": "🎮 نخستین واکنش‌ها به فیلم Dune: Part Three منتشر شدند\n\nبا بحث‌برانگیزترین فیلم سه‌گانه طرف هستیم\n\n🔗 منبع: https://vigiato.net/r/dune-part-three-first-reactions",
+   "item": {
+    "title": "نخستین واکنش‌ها به فیلم Dune: Part Three منتشر شدند",
+    "summary": "با بحث‌برانگیزترین فیلم سه‌گانه طرف هستیم",
+    "link": "https://vigiato.net/r/dune-part-three-first-reactions"
+   },
+   "ts": 1796480005
+  },
+  "c07494b3": {
+   "text": "🎮 سه هفته پیگیری برای رفع توقیف «یل»؛ تلاش‌های فیلم‌نت بی‌نتیجه مانده است\n\nهمچنان خبری از بازگشت یل نیست\n\n🔗 منبع: https://vigiato.net/r/yal-series-suspension-legal-issue",
+   "item": {
+    "title": "سه هفته پیگیری برای رفع توقیف «یل»؛ تلاش‌های فیلم‌نت بی‌نتیجه مانده است",
+    "summary": "همچنان خبری از بازگشت یل نیست",
+    "link": "https://vigiato.net/r/yal-series-suspension-legal-issue"
+   },
+   "ts": 1796480006
   }
  }
 }
