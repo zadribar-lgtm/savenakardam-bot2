@@ -1559,7 +1559,11 @@
   "https://www.zoomg.ir/game-news/421008-divinity-expanded-character-customization-player-freedom/",
   "https://www.zoomg.ir/android-games/420996-best-gta-like-games-android-ios/",
   "https://vigiato.net/r/vigiato-goty-2026",
-  "https://vigiato.net/r/does-the-legend-of-zelda-ocarina-of-time-remake-deserve-game-of-the-year-nomination"
+  "https://vigiato.net/r/does-the-legend-of-zelda-ocarina-of-time-remake-deserve-game-of-the-year-nomination",
+  "https://www.zoomg.ir/game-news/421011-mortal-kombat-another-reboot-rumor/",
+  "https://www.zoomg.ir/game-news/421010-resident-evil-veronica-tga-reveal/",
+  "https://www.zoomg.ir/game-articles/420999-the-past-within-mobile-game/",
+  "https://vigiato.net/r/resident-evil-veronica-game-awards-2026"
  ],
  "pending": {
   "9ef3dcd5": {
@@ -3298,6 +3302,42 @@
     "link": "https://vigiato.net/r/does-the-legend-of-zelda-ocarina-of-time-remake-deserve-game-of-the-year-nomination"
    },
    "ts": 1796498996
+  },
+  "1e35fc5a": {
+   "text": "🎮 گزارش‌ها از ریبوت دوباره مجموعه Mortal Kombat خبر می‌دهند\n\nگزارش‌های تازه نشان می‌دهد استودیو ندرلم احتمال ریبوت دوباره‌ی مجموعه Mortal Kombat را بررسی می‌کند.\n\n🔗 منبع: https://www.zoomg.ir/game-news/421011-mortal-kombat-another-reboot-rumor/",
+   "item": {
+    "title": "گزارش‌ها از ریبوت دوباره مجموعه Mortal Kombat خبر می‌دهند",
+    "summary": "گزارش‌های تازه نشان می‌دهد استودیو ندرلم احتمال ریبوت دوباره‌ی مجموعه Mortal Kombat را بررسی می‌کند.",
+    "link": "https://www.zoomg.ir/game-news/421011-mortal-kombat-another-reboot-rumor/"
+   },
+   "ts": 1796501946
+  },
+  "847f99bb": {
+   "text": "🎮 پوستر جدیدی از Resident Evil Veronica منتشر شد + تاریخ انتشار تریلر بعدی\n\nبرگزارکنندگان گیم اواردز ۲۰۲۶ تأیید کردند که نسخه‌ی بازسازی‌شده‌ی Resident Evil Veronica در مراسم اصلی نمایش داده می‌شود.\n\n🔗 منبع: https://www.zoomg.ir/game-news/421010-resident-evil-veronica-tga-reveal/",
+   "item": {
+    "title": "پوستر جدیدی از Resident Evil Veronica منتشر شد + تاریخ انتشار تریلر بعدی",
+    "summary": "برگزارکنندگان گیم اواردز ۲۰۲۶ تأیید کردند که نسخه‌ی بازسازی‌شده‌ی Resident Evil Veronica در مراسم اصلی نمایش داده می‌شود.",
+    "link": "https://www.zoomg.ir/game-news/421010-resident-evil-veronica-tga-reveal/"
+   },
+   "ts": 1796501948
+  },
+  "be158977": {
+   "text": "🎮 معرفی بازی موبایل The Past Within | گذشته و آینده در دستان شما\n\nبازی The Past Within یک معمای دونفره است که شما را میان گذشته و آینده به همکاری می‌کشاند.\n\n🔗 منبع: https://www.zoomg.ir/game-articles/420999-the-past-within-mobile-game/",
+   "item": {
+    "title": "معرفی بازی موبایل The Past Within | گذشته و آینده در دستان شما",
+    "summary": "بازی The Past Within یک معمای دونفره است که شما را میان گذشته و آینده به همکاری می‌کشاند.",
+    "link": "https://www.zoomg.ir/game-articles/420999-the-past-within-mobile-game/"
+   },
+   "ts": 1796501950
+  },
+  "d336c569": {
+   "text": "🎮 نمایش جدید بازی Resident Evil Veronica در مراسم گیم اواردز تایید شد\n\nجزیره راکفورت در انتظار است\n\n🔗 منبع: https://vigiato.net/r/resident-evil-veronica-game-awards-2026",
+   "item": {
+    "title": "نمایش جدید بازی Resident Evil Veronica در مراسم گیم اواردز تایید شد",
+    "summary": "جزیره راکفورت در انتظار است",
+    "link": "https://vigiato.net/r/resident-evil-veronica-game-awards-2026"
+   },
+   "ts": 1796501951
   }
  }
 }
