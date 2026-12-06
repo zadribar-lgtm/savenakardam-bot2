@@ -1593,7 +1593,10 @@
   "https://vigiato.net/r/sebastian-stan-batman-2-hardest-role",
   "https://vigiato.net/r/%d8%ae%d8%b4%d9%86%d8%aa%d8%b1%db%8c%d9%86-%d8%b3%d8%b1%db%8c-%d8%a8%d8%a7%d8%b2%db%8c%d9%87%d8%a7%db%8c-%d8%aa%d8%a7%d8%b1%db%8c%d8%ae-%d9%88%db%8c%d8%af%db%8c%d9%88%da%af%db%8c",
   "https://www.zoomg.ir/game-news/421023-gta-6-quiet-missions-development/",
-  "https://www.zoomg.ir/game-news/421024-resident-evil-veronica-fall-2027/"
+  "https://www.zoomg.ir/game-news/421024-resident-evil-veronica-fall-2027/",
+  "https://www.zoomg.ir/game-news/421025-apple-tv-4k-ps2/",
+  "https://www.zoomg.ir/game-news/421026-bethesda-elder-scrolls-6-playtest/",
+  "https://vigiato.net/r/spyro-a-realm-beyond-pre-orders-game-awards-2026"
  ],
  "pending": {
   "2f062f95": {
@@ -3359,6 +3362,33 @@
     "link": "https://www.zoomg.ir/game-news/421024-resident-evil-veronica-fall-2027/"
    },
    "ts": 1796561102
+  },
+  "e6d15548": {
+   "text": "🎮 بازگشت بازی‌های خاطره‌انگیز پلی استیشن ۲ روی Apple TV 4K\n\nنسخه‌ی آزمایشی Consoles 2.0 بازی‌های پلی استیشن ۲ را حتی روی Apple TV 4K پنج‌ساله اجرا می‌کند و خاطرات کنسول‌های قدیمی را زنده نگه می‌دارد.\n\n🔗 منبع: https://www.zoomg.ir/game-news/421025-apple-tv-4k-ps2/",
+   "item": {
+    "title": "بازگشت بازی‌های خاطره‌انگیز پلی استیشن ۲ روی Apple TV 4K",
+    "summary": "نسخه‌ی آزمایشی Consoles 2.0 بازی‌های پلی استیشن ۲ را حتی روی Apple TV 4K پنج‌ساله اجرا می‌کند و خاطرات کنسول‌های قدیمی را زنده نگه می‌دارد.",
+    "link": "https://www.zoomg.ir/game-news/421025-apple-tv-4k-ps2/"
+   },
+   "ts": 1796564944
+  },
+  "09546267": {
+   "text": "🎮 ‏بتسدا آرزوی طرفدار مبتلا به سرطان The Elder Scrolls 6 را برآورده کرد\n\nبتسدا با دعوت از یک هوادار مبتلا به سرطان به استودیوی مریلند، امکان تجربه‌ی نسخه‌ی آزمایشی The Elder Scrolls 6: Sentinel را برای او فراهم کرد.\n\n🔗 منبع: https://www.zoomg.ir/game-news/421026-bethesda-elder-scrolls-6-playtest/",
+   "item": {
+    "title": "‏بتسدا آرزوی طرفدار مبتلا به سرطان The Elder Scrolls 6 را برآورده کرد",
+    "summary": "بتسدا با دعوت از یک هوادار مبتلا به سرطان به استودیوی مریلند، امکان تجربه‌ی نسخه‌ی آزمایشی The Elder Scrolls 6: Sentinel را برای او فراهم کرد.",
+    "link": "https://www.zoomg.ir/game-news/421026-bethesda-elder-scrolls-6-playtest/"
+   },
+   "ts": 1796564945
+  },
+  "db03db45": {
+   "text": "🎮 تاریخ انتشار بازی Spyro: A Realm Beyond احتمالا در مراسم گیم اواردز مشخص می‌شود\n\nهمچنین جزئیاتی از ادیشن‌های بازی لو رفته است\n\n🔗 منبع: https://vigiato.net/r/spyro-a-realm-beyond-pre-orders-game-awards-2026",
+   "item": {
+    "title": "تاریخ انتشار بازی Spyro: A Realm Beyond احتمالا در مراسم گیم اواردز مشخص می‌شود",
+    "summary": "همچنین جزئیاتی از ادیشن‌های بازی لو رفته است",
+    "link": "https://vigiato.net/r/spyro-a-realm-beyond-pre-orders-game-awards-2026"
+   },
+   "ts": 1796564947
   }
  }
 }
