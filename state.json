@@ -1602,7 +1602,9 @@
   "https://www.zoomg.ir/cinema-news/421029-marlyne-barrett-chicago-med-dies/",
   "https://vigiato.net/r/new-batman-arkham-game-2028-rocksteady-superman-rumor",
   "https://vigiato.net/r/next-mortal-kombat-game-not-reboot",
-  "https://vigiato.net/r/judas-game-reportedly-set-to-appear-in-the-game-awards-2026"
+  "https://vigiato.net/r/judas-game-reportedly-set-to-appear-in-the-game-awards-2026",
+  "https://www.zoomg.ir/cinema-news/421032-hassan-tasiri-iranian-actor-dies/",
+  "https://www.zoomg.ir/game-news/421030-mortal-kombat-1-sales-sequel/"
  ],
  "pending": {
   "bc247adf": {
@@ -3377,6 +3379,24 @@
     "link": "https://vigiato.net/r/judas-game-reportedly-set-to-appear-in-the-game-awards-2026"
    },
    "ts": 1796570201
+  },
+  "dff602d3": {
+   "text": "🎮 حسن تسعیری بازیگر سینما و تلویزیون درگذشت\n\nحسن تسعیری، بازیگر سینما، تئاتر، تلویزیون و رادیو، پس از انجام عمل جراحی قلب در گرجستان درگذشت و در تفلیس به خاک سپرده می‌شود.\n\n🔗 منبع: https://www.zoomg.ir/cinema-news/421032-hassan-tasiri-iranian-actor-dies/",
+   "item": {
+    "title": "حسن تسعیری بازیگر سینما و تلویزیون درگذشت",
+    "summary": "حسن تسعیری، بازیگر سینما، تئاتر، تلویزیون و رادیو، پس از انجام عمل جراحی قلب در گرجستان درگذشت و در تفلیس به خاک سپرده می‌شود.",
+    "link": "https://www.zoomg.ir/cinema-news/421032-hassan-tasiri-iranian-actor-dies/"
+   },
+   "ts": 1796572803
+  },
+  "91f921b5": {
+   "text": "🎮 فروش بازی Mortal Kombat 1 به رکورد قابل‌توجهی رسید\n\nاد بون تأیید کرد فروش Mortal Kombat 1 به حدود ۹.۵ میلیون نسخه رسیده است و بازی بعدی مجموعه ریبوت نخواهد بود.\n\n🔗 منبع: https://www.zoomg.ir/game-news/421030-mortal-kombat-1-sales-sequel/",
+   "item": {
+    "title": "فروش بازی Mortal Kombat 1 به رکورد قابل‌توجهی رسید",
+    "summary": "اد بون تأیید کرد فروش Mortal Kombat 1 به حدود ۹.۵ میلیون نسخه رسیده است و بازی بعدی مجموعه ریبوت نخواهد بود.",
+    "link": "https://www.zoomg.ir/game-news/421030-mortal-kombat-1-sales-sequel/"
+   },
+   "ts": 1796572805
   }
  }
 }
