@@ -1598,7 +1598,11 @@
   "https://www.zoomg.ir/game-news/421026-bethesda-elder-scrolls-6-playtest/",
   "https://vigiato.net/r/spyro-a-realm-beyond-pre-orders-game-awards-2026",
   "https://www.zoomg.ir/game-news/421028-new-batman-arkham-game-2028/",
-  "https://vigiato.net/r/resident-evil-veronica-release-window-2027"
+  "https://vigiato.net/r/resident-evil-veronica-release-window-2027",
+  "https://www.zoomg.ir/cinema-news/421029-marlyne-barrett-chicago-med-dies/",
+  "https://vigiato.net/r/new-batman-arkham-game-2028-rocksteady-superman-rumor",
+  "https://vigiato.net/r/next-mortal-kombat-game-not-reboot",
+  "https://vigiato.net/r/judas-game-reportedly-set-to-appear-in-the-game-awards-2026"
  ],
  "pending": {
   "bc247adf": {
@@ -3337,6 +3341,42 @@
     "link": "https://vigiato.net/r/resident-evil-veronica-release-window-2027"
    },
    "ts": 1796567489
+  },
+  "0d3524c7": {
+   "text": "🎮 مارلین برت، بازیگر سریال Chicago Med در ۴۸ سالگی درگذشت\n\nمارلین برت، بازیگر نقش مگی لاک‌وود در نزدیک به ۲۰۰ قسمت سریال Chicago Med در ۴۸ سالگی درگذشت.\n\n🔗 منبع: https://www.zoomg.ir/cinema-news/421029-marlyne-barrett-chicago-med-dies/",
+   "item": {
+    "title": "مارلین برت، بازیگر سریال Chicago Med در ۴۸ سالگی درگذشت",
+    "summary": "مارلین برت، بازیگر نقش مگی لاک‌وود در نزدیک به ۲۰۰ قسمت سریال Chicago Med در ۴۸ سالگی درگذشت.",
+    "link": "https://www.zoomg.ir/cinema-news/421029-marlyne-barrett-chicago-med-dies/"
+   },
+   "ts": 1796570193
+  },
+  "69303d7f": {
+   "text": "🎮 بازی جدید Batman: Arkham احتمالا در سال ۲۰۲۸ منتشر می‌شود\n\nاستودیوی سازنده Arkham Origins هم مشغول ساخت بازی Superman است!\n\n🔗 منبع: https://vigiato.net/r/new-batman-arkham-game-2028-rocksteady-superman-rumor",
+   "item": {
+    "title": "بازی جدید Batman: Arkham احتمالا در سال ۲۰۲۸ منتشر می‌شود",
+    "summary": "استودیوی سازنده Arkham Origins هم مشغول ساخت بازی Superman است!",
+    "link": "https://vigiato.net/r/new-batman-arkham-game-2028-rocksteady-superman-rumor"
+   },
+   "ts": 1796570194
+  },
+  "c16702aa": {
+   "text": "🎮 اد بون تایید کرد که نسخه بعدی Mortal Kombat ریبوت نخواهد بود\n\nشایعات زیادی پخش شده بود که این مجموعه باری دیگر به لحاظ داستانی از نو بازسازی خواهد شد\n\n🔗 منبع: https://vigiato.net/r/next-mortal-kombat-game-not-reboot",
+   "item": {
+    "title": "اد بون تایید کرد که نسخه بعدی Mortal Kombat ریبوت نخواهد بود",
+    "summary": "شایعات زیادی پخش شده بود که این مجموعه باری دیگر به لحاظ داستانی از نو بازسازی خواهد شد",
+    "link": "https://vigiato.net/r/next-mortal-kombat-game-not-reboot"
+   },
+   "ts": 1796570199
+  },
+  "d36f7e9d": {
+   "text": "🎮 شایعه: بازی Judas در گیم آواردز ۲۰۲۶ نمایش خواهد داشت\n\nاحتمال حضور این بازی بسیار بالا رفته است\n\n🔗 منبع: https://vigiato.net/r/judas-game-reportedly-set-to-appear-in-the-game-awards-2026",
+   "item": {
+    "title": "شایعه: بازی Judas در گیم آواردز ۲۰۲۶ نمایش خواهد داشت",
+    "summary": "احتمال حضور این بازی بسیار بالا رفته است",
+    "link": "https://vigiato.net/r/judas-game-reportedly-set-to-appear-in-the-game-awards-2026"
+   },
+   "ts": 1796570201
   }
  }
 }
