@@ -1606,7 +1606,9 @@
   "https://www.zoomg.ir/cinema-news/421032-hassan-tasiri-iranian-actor-dies/",
   "https://www.zoomg.ir/game-news/421030-mortal-kombat-1-sales-sequel/",
   "https://www.zoomg.ir/cinema-news/421033-chris-hemsworth-cillian-murphy-doom/",
-  "https://vigiato.net/r/clayface-movie-review"
+  "https://vigiato.net/r/clayface-movie-review",
+  "https://www.zoomg.ir/pr/421035-dadpaya-reportage-december-2026/",
+  "https://www.zoomg.ir/game-news/421034-jason-schreier-game-awards-2026/"
  ],
  "pending": {
   "b835af16": {
@@ -3327,6 +3329,24 @@
     "link": "https://vigiato.net/r/clayface-movie-review"
    },
    "ts": 1796575318
+  },
+  "86487862": {
+   "text": "🎮 از سرقت اکانت تا کلاهبرداری در خریدوفروش آیتم‌های بازی؛ چطور پیگیری کنیم؟\n\nدر سرقت اکانت بازی اولویت با قطع دسترسی سارق و ثبت تیکت فوری است، اما در کلاهبرداری معاملاتی باید مدارک واریز و چت را حفظ کرد.\n\n🔗 منبع: https://www.zoomg.ir/pr/421035-dadpaya-reportage-december-2026/",
+   "item": {
+    "title": "از سرقت اکانت تا کلاهبرداری در خریدوفروش آیتم‌های بازی؛ چطور پیگیری کنیم؟",
+    "summary": "در سرقت اکانت بازی اولویت با قطع دسترسی سارق و ثبت تیکت فوری است، اما در کلاهبرداری معاملاتی باید مدارک واریز و چت را حفظ کرد.",
+    "link": "https://www.zoomg.ir/pr/421035-dadpaya-reportage-december-2026/"
+   },
+   "ts": 1796578087
+  },
+  "0c79b92a": {
+   "text": "🎮 جیسون شرایر: گیم اواردز ۲۰۲۶ احتمالا انتظارات گیمرها را برآورده نخواهد کرد\n\nجیسون شرایر اعلام کرد تاکنون خبری از معرفی‌های غافلگیرکننده و بزرگ در مراسم گیم اواردز ۲۰۲۶ نشنیده است.\n\n🔗 منبع: https://www.zoomg.ir/game-news/421034-jason-schreier-game-awards-2026/",
+   "item": {
+    "title": "جیسون شرایر: گیم اواردز ۲۰۲۶ احتمالا انتظارات گیمرها را برآورده نخواهد کرد",
+    "summary": "جیسون شرایر اعلام کرد تاکنون خبری از معرفی‌های غافلگیرکننده و بزرگ در مراسم گیم اواردز ۲۰۲۶ نشنیده است.",
+    "link": "https://www.zoomg.ir/game-news/421034-jason-schreier-game-awards-2026/"
+   },
+   "ts": 1796578089
   }
  }
 }
