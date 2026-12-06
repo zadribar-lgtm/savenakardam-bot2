@@ -1567,7 +1567,9 @@
   "https://www.zoomg.ir/game-news/421012-super-street-fighter-6-rumor/",
   "https://vigiato.net/r/shawn-levy-teases-legacy-connections-in-star-wars-starfighter-but-says-its-ryan-goslings-movie",
   "https://vigiato.net/r/fortnite-infinite-launch-trailer-new-gameplay-features",
-  "https://vigiato.net/r/riot-games-project-flx-football-gameplay-leak"
+  "https://vigiato.net/r/riot-games-project-flx-football-gameplay-leak",
+  "https://www.zoomg.ir/game-news/421014-gta-6-snow-weather-clips/",
+  "https://www.zoomg.ir/game-articles/421013-fortnite-infinite-first-person-run-system/"
  ],
  "pending": {
   "de8ea17b": {
@@ -3288,6 +3290,24 @@
     "link": "https://vigiato.net/r/riot-games-project-flx-football-gameplay-leak"
    },
    "ts": 1796532009
+  },
+  "5deae5e4": {
+   "text": "🎮 سازنده‌های ماد آب و هوای برفی را به GTA 6 اضافه کردند\n\nمادسازها با دستکاری فایل‌های GTA 6، جلوه‌های گرافیکی آب‌وهوای برفی را در نقشه‌ی لئونیدا به نمایش گذاشتند.\n\n🔗 منبع: https://www.zoomg.ir/game-news/421014-gta-6-snow-weather-clips/",
+   "item": {
+    "title": "سازنده‌های ماد آب و هوای برفی را به GTA 6 اضافه کردند",
+    "summary": "مادسازها با دستکاری فایل‌های GTA 6، جلوه‌های گرافیکی آب‌وهوای برفی را در نقشه‌ی لئونیدا به نمایش گذاشتند.",
+    "link": "https://www.zoomg.ir/game-news/421014-gta-6-snow-weather-clips/"
+   },
+   "ts": 1796538539
+  },
+  "36cca975": {
+   "text": "🎮 حالت اول‌شخص و سیستم پاداش جدید به فورتنایت اضافه شد\n\nاپیک گیمز با انتشار Fortnite Infinite، حالت اول‌شخص بتل‌رویال و سیستم پاداش پیوسته را برای بازیکنان حرفه‌ای به بازی اضافه کرد.\n\n🔗 منبع: https://www.zoomg.ir/game-articles/421013-fortnite-infinite-first-person-run-system/",
+   "item": {
+    "title": "حالت اول‌شخص و سیستم پاداش جدید به فورتنایت اضافه شد",
+    "summary": "اپیک گیمز با انتشار Fortnite Infinite، حالت اول‌شخص بتل‌رویال و سیستم پاداش پیوسته را برای بازیکنان حرفه‌ای به بازی اضافه کرد.",
+    "link": "https://www.zoomg.ir/game-articles/421013-fortnite-infinite-first-person-run-system/"
+   },
+   "ts": 1796538540
   }
  }
 }
