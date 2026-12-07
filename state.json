@@ -1617,18 +1617,11 @@
   "https://www.zoomg.ir/game-news/421037-valve-steam-deck-dog-hair/",
   "https://www.zoomg.ir/game-articles/421039-midnight-rogues-game-overview/",
   "https://www.zoomg.ir/game-news/421040-valve-source-1-security-vulnerability/",
-  "https://vigiato.net/r/gta-6-rockstar-explains-higher-narrative-stakes"
+  "https://vigiato.net/r/gta-6-rockstar-explains-higher-narrative-stakes",
+  "https://vigiato.net/r/avengers-doomsday-worldwide-presales-300-million",
+  "https://vigiato.net/r/the-game-awards-2026-major-game-reveals"
  ],
  "pending": {
-  "1418c60a": {
-   "text": "🎮 لاریان: Baldur’s Gate 3 در مقایسه با Divinity خطی به نظر می‌رسد\n\nکارگردان استودیوی لاریان مدعی شد آزادی عمل و گستردگی انتخاب‌ها در نسخه جدید Divinity اثر قبلی آن‌ها یعنی Baldur's Gate 3 را خطی جلوه می‌دهد.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420938-divinity-choices-consequences-larian-studios/",
-   "item": {
-    "title": "لاریان: Baldur’s Gate 3 در مقایسه با Divinity خطی به نظر می‌رسد",
-    "summary": "کارگردان استودیوی لاریان مدعی شد آزادی عمل و گستردگی انتخاب‌ها در نسخه جدید Divinity اثر قبلی آن‌ها یعنی Baldur's Gate 3 را خطی جلوه می‌دهد.",
-    "link": "https://www.zoomg.ir/game-news/420938-divinity-choices-consequences-larian-studios/"
-   },
-   "ts": 1796355634
-  },
   "e0771662": {
    "text": "🎮 جزئیاتی از داستان اولین بسته‌الحاقی GTA 6 فاش شد\n\nگزارش‌های جدید از داستان نخستین بسته‌الحاقی داستانی GTA 6 پرده برمی‌دارند.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420939-gta-6-cal-dlc-rumor/",
    "item": {
@@ -3248,6 +3241,24 @@
     "link": "https://vigiato.net/r/gta-6-rockstar-explains-higher-narrative-stakes"
    },
    "ts": 1796614731
+  },
+  "871729af": {
+   "text": "🎮 پیش‌فروش جهانی اونجرز دومزدی از ۳۰۰ میلیون دلار عبور کرد\n\nروز دووم فقط و فقط برای مارول است\n\n🔗 منبع: https://vigiato.net/r/avengers-doomsday-worldwide-presales-300-million",
+   "item": {
+    "title": "پیش‌فروش جهانی اونجرز دومزدی از ۳۰۰ میلیون دلار عبور کرد",
+    "summary": "روز دووم فقط و فقط برای مارول است",
+    "link": "https://vigiato.net/r/avengers-doomsday-worldwide-presales-300-million"
+   },
+   "ts": 1796619089
+  },
+  "df12842a": {
+   "text": "🎮 مراسم گیم اواردز احتمالا میزبان حداقل یک رونمایی بزرگ خواهد بود\n\nظاهرا با مراسم پرباری طرف هستیم\n\n🔗 منبع: https://vigiato.net/r/the-game-awards-2026-major-game-reveals",
+   "item": {
+    "title": "مراسم گیم اواردز احتمالا میزبان حداقل یک رونمایی بزرگ خواهد بود",
+    "summary": "ظاهرا با مراسم پرباری طرف هستیم",
+    "link": "https://vigiato.net/r/the-game-awards-2026-major-game-reveals"
+   },
+   "ts": 1796619090
   }
  }
 }
