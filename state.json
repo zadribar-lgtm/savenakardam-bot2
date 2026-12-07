@@ -1619,36 +1619,10 @@
   "https://www.zoomg.ir/game-news/421040-valve-source-1-security-vulnerability/",
   "https://vigiato.net/r/gta-6-rockstar-explains-higher-narrative-stakes",
   "https://vigiato.net/r/avengers-doomsday-worldwide-presales-300-million",
-  "https://vigiato.net/r/the-game-awards-2026-major-game-reveals"
+  "https://vigiato.net/r/the-game-awards-2026-major-game-reveals",
+  "https://www.zoomg.ir/game-news/421041-bethesda-elder-scrolls-fan-cancer/"
  ],
  "pending": {
-  "e0771662": {
-   "text": "🎮 جزئیاتی از داستان اولین بسته‌الحاقی GTA 6 فاش شد\n\nگزارش‌های جدید از داستان نخستین بسته‌الحاقی داستانی GTA 6 پرده برمی‌دارند.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420939-gta-6-cal-dlc-rumor/",
-   "item": {
-    "title": "جزئیاتی از داستان اولین بسته‌الحاقی GTA 6 فاش شد",
-    "summary": "گزارش‌های جدید از داستان نخستین بسته‌الحاقی داستانی GTA 6 پرده برمی‌دارند.",
-    "link": "https://www.zoomg.ir/game-news/420939-gta-6-cal-dlc-rumor/"
-   },
-   "ts": 1796360043
-  },
-  "d0976772": {
-   "text": "🎮 ایکس‌باکس استودیوی Halo Studios را تعطیل نمی‌کند\n\nایکس‌باکس با رد شایعات تعطیلی Halo Studios اعلام کرد این تیم به پشتیبانی از نسخه‌های فعلی مجموعه ادامه خواهد داد.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420940-xbox-keeps-halo-studios-open/",
-   "item": {
-    "title": "ایکس‌باکس استودیوی Halo Studios را تعطیل نمی‌کند",
-    "summary": "ایکس‌باکس با رد شایعات تعطیلی Halo Studios اعلام کرد این تیم به پشتیبانی از نسخه‌های فعلی مجموعه ادامه خواهد داد.",
-    "link": "https://www.zoomg.ir/game-news/420940-xbox-keeps-halo-studios-open/"
-   },
-   "ts": 1796363317
-  },
-  "117d6a10": {
-   "text": "🎮 فصل دوم سریال A Knight of the Seven Kingdoms در زمستان ۱۴۰۵ منتشر می‌شود\n\nیکی از کارگردانان جدید این تاریخ را اعلام کرده است\n\n🔗 منبع: https://vigiato.net/r/a-knight-of-the-seven-kingdoms-season-2-february-2027-release",
-   "item": {
-    "title": "فصل دوم سریال A Knight of the Seven Kingdoms در زمستان ۱۴۰۵ منتشر می‌شود",
-    "summary": "یکی از کارگردانان جدید این تاریخ را اعلام کرده است",
-    "link": "https://vigiato.net/r/a-knight-of-the-seven-kingdoms-season-2-february-2027-release"
-   },
-   "ts": 1796363318
-  },
   "a19d8cb7": {
    "text": "🎮 بازی Divinity از نظر گرافیکی پیشرفت بسیار زیادی دارد\n\nاستودیو لاریان با ارتقای زیرساخت‌های موشن‌کپچر، نورپردازی و مدیریت جمعیت، جهش فنی چشمگیری را در نسخه‌ی بعدی مجموعه‌ی Divinity نسبت به Baldur's Gate 3 رقم می‌زند.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420941-larian-divinity-tech-improvements-bg3/",
    "item": {
@@ -3259,6 +3233,15 @@
     "link": "https://vigiato.net/r/the-game-awards-2026-major-game-reveals"
    },
    "ts": 1796619090
+  },
+  "84c49625": {
+   "text": "🎮 هدیه‌ی انسانی بتسدا به هوادار سرطانی؛ تجربه‌ی زودهنگام The Elder Scrolls 6\n\nبتسدا یک هوادار مبتلا به سرطان را به استودیوی خود در مریلند برد تا نسخه‌ی اولیه‌ی The Elder Scrolls 6: Sentinel را تجربه کند.\n\n🔗 منبع: https://www.zoomg.ir/game-news/421041-bethesda-elder-scrolls-fan-cancer/",
+   "item": {
+    "title": "هدیه‌ی انسانی بتسدا به هوادار سرطانی؛ تجربه‌ی زودهنگام The Elder Scrolls 6",
+    "summary": "بتسدا یک هوادار مبتلا به سرطان را به استودیوی خود در مریلند برد تا نسخه‌ی اولیه‌ی The Elder Scrolls 6: Sentinel را تجربه کند.",
+    "link": "https://www.zoomg.ir/game-news/421041-bethesda-elder-scrolls-fan-cancer/"
+   },
+   "ts": 1796622938
   }
  }
 }
