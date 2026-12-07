@@ -1620,18 +1620,12 @@
   "https://vigiato.net/r/gta-6-rockstar-explains-higher-narrative-stakes",
   "https://vigiato.net/r/avengers-doomsday-worldwide-presales-300-million",
   "https://vigiato.net/r/the-game-awards-2026-major-game-reveals",
-  "https://www.zoomg.ir/game-news/421041-bethesda-elder-scrolls-fan-cancer/"
+  "https://www.zoomg.ir/game-news/421041-bethesda-elder-scrolls-fan-cancer/",
+  "https://www.zoomg.ir/game-news/421043-gta-6-higher-stakes-rockstar/",
+  "https://www.zoomg.ir/game-news/421042-dune-2000-opend2k-3d-engine/",
+  "https://vigiato.net/r/halo-co-creator-marcus-lehto-says-hes-open-to-helping-methodical-games-with-the-franchises-next-chapter"
  ],
  "pending": {
-  "a19d8cb7": {
-   "text": "🎮 بازی Divinity از نظر گرافیکی پیشرفت بسیار زیادی دارد\n\nاستودیو لاریان با ارتقای زیرساخت‌های موشن‌کپچر، نورپردازی و مدیریت جمعیت، جهش فنی چشمگیری را در نسخه‌ی بعدی مجموعه‌ی Divinity نسبت به Baldur's Gate 3 رقم می‌زند.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420941-larian-divinity-tech-improvements-bg3/",
-   "item": {
-    "title": "بازی Divinity از نظر گرافیکی پیشرفت بسیار زیادی دارد",
-    "summary": "استودیو لاریان با ارتقای زیرساخت‌های موشن‌کپچر، نورپردازی و مدیریت جمعیت، جهش فنی چشمگیری را در نسخه‌ی بعدی مجموعه‌ی Divinity نسبت به Baldur's Gate 3 رقم می‌زند.",
-    "link": "https://www.zoomg.ir/game-news/420941-larian-divinity-tech-improvements-bg3/"
-   },
-   "ts": 1796366755
-  },
   "d4d04db4": {
    "text": "🎮 بازی Darkshaper Caesar در سبک مخفی‌کاری و در روم باستان معرفی شد\n\nاستودیوی Stormind Games از بازی مخفی‌کاری جدید Darkshaper Caesar در روم باستان ماوراءطبیعی برای عرضه در سال ۲۰۲۷ رونمایی کرد.\n\n🔗 منبع: https://www.zoomg.ir/game-trailers/420944-darkshaper-caesar-game-announced/",
    "item": {
@@ -3242,6 +3236,33 @@
     "link": "https://www.zoomg.ir/game-news/421041-bethesda-elder-scrolls-fan-cancer/"
    },
    "ts": 1796622938
+  },
+  "cc2fe21b": {
+   "text": "🎮 راک‌استار: GTA 6 همان هویت همیشگی را با ریسک‌های جدید ارائه می‌دهد\n\nاعضای تیم راک‌استار گیمز توضیح دادند که GTA 6 ضمن حفظ هویت همیشگی مجموعه، بر ریسک‌های ملموس و کشمکش‌های درونی بازیکنان تمرکز دارد.\n\n🔗 منبع: https://www.zoomg.ir/game-news/421043-gta-6-higher-stakes-rockstar/",
+   "item": {
+    "title": "راک‌استار: GTA 6 همان هویت همیشگی را با ریسک‌های جدید ارائه می‌دهد",
+    "summary": "اعضای تیم راک‌استار گیمز توضیح دادند که GTA 6 ضمن حفظ هویت همیشگی مجموعه، بر ریسک‌های ملموس و کشمکش‌های درونی بازیکنان تمرکز دارد.",
+    "link": "https://www.zoomg.ir/game-news/421043-gta-6-higher-stakes-rockstar/"
+   },
+   "ts": 1796627274
+  },
+  "0965122c": {
+   "text": "🎮 بازی استراتژی کلاسیک Dune 2000 با کمک طرفداران بازسازی شد\n\nطرفداران Dune 2000 با توسعه‌ی موتور متن‌باز OpenD2K، گرافیک سه‌بعدی، نورپردازی مدرن و کمپین جدیدی را به کلاسیک سال ۱۹۹۸ می‌آورند.\n\n🔗 منبع: https://www.zoomg.ir/game-news/421042-dune-2000-opend2k-3d-engine/",
+   "item": {
+    "title": "بازی استراتژی کلاسیک Dune 2000 با کمک طرفداران بازسازی شد",
+    "summary": "طرفداران Dune 2000 با توسعه‌ی موتور متن‌باز OpenD2K، گرافیک سه‌بعدی، نورپردازی مدرن و کمپین جدیدی را به کلاسیک سال ۱۹۹۸ می‌آورند.",
+    "link": "https://www.zoomg.ir/game-news/421042-dune-2000-opend2k-3d-engine/"
+   },
+   "ts": 1796627276
+  },
+  "2ddfe3c5": {
+   "text": "🎮 مارکوس لتو از خالقان هیلو برای انتقال تجربیات خود به نسل جدید توسعه‌دهندگان آماده است\n\n«بخش بزرگی از زندگی من صرف جهان هیلو شده است.»\n\n🔗 منبع: https://vigiato.net/r/halo-co-creator-marcus-lehto-says-hes-open-to-helping-methodical-games-with-the-franchises-next-chapter",
+   "item": {
+    "title": "مارکوس لتو از خالقان هیلو برای انتقال تجربیات خود به نسل جدید توسعه‌دهندگان آماده است",
+    "summary": "«بخش بزرگی از زندگی من صرف جهان هیلو شده است.»",
+    "link": "https://vigiato.net/r/halo-co-creator-marcus-lehto-says-hes-open-to-helping-methodical-games-with-the-franchises-next-chapter"
+   },
+   "ts": 1796627277
   }
  }
 }
