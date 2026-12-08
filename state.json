@@ -1679,27 +1679,10 @@
   "https://vigiato.net/r/blizzcon-skips-2027-returns-in-2028",
   "https://vigiato.net/r/fable-main-story-and-side-content-playtime",
   "https://vigiato.net/r/the-game-awards-2026-players-voice-final-nominees",
-  "https://www.zoomg.ir/game-news/421069-josh-sawyer-elden-ring-open-world/"
+  "https://www.zoomg.ir/game-news/421069-josh-sawyer-elden-ring-open-world/",
+  "https://www.zoomg.ir/game-articles/421070-gta-6-rob-nelson-humility/"
  ],
  "pending": {
-  "0bb3d0e8": {
-   "text": "🎮 بیش از ۸۰ درصد بازیسازان نگران آینده شغلی خود هستند\n\nنظرسنجی جدید GDC نشان می‌دهد ۳۴ درصد از بازی‌سازان طی دو سال اخیر تعدیل شده‌اند و بیش از ۸۰ درصد نگران آینده شغلی خود هستند.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420979-gdc-survey-dev-layoffs-crisis/",
-   "item": {
-    "title": "بیش از ۸۰ درصد بازیسازان نگران آینده شغلی خود هستند",
-    "summary": "نظرسنجی جدید GDC نشان می‌دهد ۳۴ درصد از بازی‌سازان طی دو سال اخیر تعدیل شده‌اند و بیش از ۸۰ درصد نگران آینده شغلی خود هستند.",
-    "link": "https://www.zoomg.ir/game-news/420979-gdc-survey-dev-layoffs-crisis/"
-   },
-   "ts": 1796451705
-  },
-  "dd3c5d35": {
-   "text": "🎮 جایگاه غیرمنتظره بازی GTA 6؛ هم‌نشینی با آثار ویکتور هوگو در پاریس\n\nاستودیوی راک‌استار اسناد محرمانه مراحل ساخت بازی GTA 6 را به کتابخانه ملی فرانسه اهدا کرد تا در کنار آثار ادبی کلاسیک نگهداری شوند.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420978-gta-6-national-library-france/",
-   "item": {
-    "title": "جایگاه غیرمنتظره بازی GTA 6؛ هم‌نشینی با آثار ویکتور هوگو در پاریس",
-    "summary": "استودیوی راک‌استار اسناد محرمانه مراحل ساخت بازی GTA 6 را به کتابخانه ملی فرانسه اهدا کرد تا در کنار آثار ادبی کلاسیک نگهداری شوند.",
-    "link": "https://www.zoomg.ir/game-news/420978-gta-6-national-library-france/"
-   },
-   "ts": 1796451706
-  },
   "df9a1e64": {
    "text": "🎮 انتشار به‌روزرسانی بزرگ بازی Marvel's Wolverine با حالت مرگ دائمی و باس راش\n\nاستودیوی اینسامنیاک گیمز با انتشار به‌روزرسانی بزرگی برای Marvel's Wolverine، حالت دشوار مرگ دائمی، باس‌راش و قابلیت‌های رزمی تازه‌ای اضافه کرد.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420981-marvels-wolverine-update-adds-permadeath/",
    "item": {
@@ -3238,6 +3221,15 @@
     "link": "https://www.zoomg.ir/game-news/421069-josh-sawyer-elden-ring-open-world/"
    },
    "ts": 1796708381
+  },
+  "633a48e3": {
+   "text": "🎮 واکنش فروتنانه‌ی سازنده‌ی GTA 6 به لقب استاد بازی‌های جهان‌باز\n\nراب نلسون، سرپرست توسعه‌ی GTA 6، با وجود موفقیت تاریخی بازی لقب استاد ژانر جهان‌باز را رد کرد و از فشار انسانی پشت ساخت لئونیدا گفت.\n\n🔗 منبع: https://www.zoomg.ir/game-articles/421070-gta-6-rob-nelson-humility/",
+   "item": {
+    "title": "واکنش فروتنانه‌ی سازنده‌ی GTA 6 به لقب استاد بازی‌های جهان‌باز",
+    "summary": "راب نلسون، سرپرست توسعه‌ی GTA 6، با وجود موفقیت تاریخی بازی لقب استاد ژانر جهان‌باز را رد کرد و از فشار انسانی پشت ساخت لئونیدا گفت.",
+    "link": "https://www.zoomg.ir/game-articles/421070-gta-6-rob-nelson-humility/"
+   },
+   "ts": 1796711700
   }
  }
 }
