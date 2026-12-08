@@ -1694,18 +1694,12 @@
   "https://www.zoomg.ir/cinema-news/421074-marvel-no-ai-avengers-doomsday/",
   "https://vigiato.net/r/cinemas-open-18-azar",
   "https://vigiato.net/r/geoff-keighley-could-host-the-back-4-blood-2-reveal-with-a-closed-beta-test-already-spotted-on-steamdb",
-  "https://vigiato.net/r/gta-6-justice-soundtrack-development-details"
+  "https://vigiato.net/r/gta-6-justice-soundtrack-development-details",
+  "https://www.zoomg.ir/game-news/421077-dawn-of-war-4-record/",
+  "https://www.zoomg.ir/game-news/421076-war-thunder-forum-closing-permanently/",
+  "https://vigiato.net/r/gta-6-the-fastest-vehicles-in-leonida-and-where-to-find-them"
  ],
  "pending": {
-  "6eb8038e": {
-   "text": "🎮 کارگردان Fallout: New Vegas حذف محتوای پس از پایان بازی را تأیید کرد\n\nکارگردان Fallout: New Vegas تأیید کرد کمبود زمان باعث حذف قابلیت گشت‌وگذار پس از پایان داستان اصلی در نسخه‌ی نهایی شد.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420986-fallout-new-vegas-cut-post-game/",
-   "item": {
-    "title": "کارگردان Fallout: New Vegas حذف محتوای پس از پایان بازی را تأیید کرد",
-    "summary": "کارگردان Fallout: New Vegas تأیید کرد کمبود زمان باعث حذف قابلیت گشت‌وگذار پس از پایان داستان اصلی در نسخه‌ی نهایی شد.",
-    "link": "https://www.zoomg.ir/game-news/420986-fallout-new-vegas-cut-post-game/"
-   },
-   "ts": 1796466390
-  },
   "a096f9f1": {
    "text": "🎮 صداپیشه‌ی برایان هدر از ضبط ۱۵ هزار خط دیالوگ برای GTA 6 خبر داد\n\nاستفن روت، صداپیشه‌ی برایان هدر در GTA 6، اعلام کرد که برای پوشش تعاملات متنوع بازیکنان، ۱۵٬۰۰۰ خط دیالوگ برای راک‌استار ضبط کرده است.\n\n🔗 منبع: https://www.zoomg.ir/game-news/420989-gta-6-brian-15000-dialogue-lines/",
    "item": {
@@ -3244,6 +3238,33 @@
     "link": "https://vigiato.net/r/gta-6-justice-soundtrack-development-details"
    },
    "ts": 1796723798
+  },
+  "48f3f5d3": {
+   "text": "🎮 بازی استراتژی Dawn of War 4 رکورد تاریخ مجموعه را در استیم شکست\n\nبازی Warhammer 40,000: Dawn of War 4 با ثبت بیش از ۷۱ هزار بازیکن هم‌زمان در استیم، رکورد جدیدی برای مجموعه‌ی خود رقم زد.\n\n🔗 منبع: https://www.zoomg.ir/game-news/421077-dawn-of-war-4-record/",
+   "item": {
+    "title": "بازی استراتژی Dawn of War 4 رکورد تاریخ مجموعه را در استیم شکست",
+    "summary": "بازی Warhammer 40,000: Dawn of War 4 با ثبت بیش از ۷۱ هزار بازیکن هم‌زمان در استیم، رکورد جدیدی برای مجموعه‌ی خود رقم زد.",
+    "link": "https://www.zoomg.ir/game-news/421077-dawn-of-war-4-record/"
+   },
+   "ts": 1796726934
+  },
+  "2c90b08b": {
+   "text": "🎮 پایان لو رفتن اسرار محرمانه نظامی؛ انجمن War Thunder تعطیل می‌شود\n\nگایجن انترتینمنت اعلام کرد انجمن رسمی بازی War Thunder در اوایل سال ۲۰۲۷ رسما تعطیل می‌شود.\n\n🔗 منبع: https://www.zoomg.ir/game-news/421076-war-thunder-forum-closing-permanently/",
+   "item": {
+    "title": "پایان لو رفتن اسرار محرمانه نظامی؛ انجمن War Thunder تعطیل می‌شود",
+    "summary": "گایجن انترتینمنت اعلام کرد انجمن رسمی بازی War Thunder در اوایل سال ۲۰۲۷ رسما تعطیل می‌شود.",
+    "link": "https://www.zoomg.ir/game-news/421076-war-thunder-forum-closing-permanently/"
+   },
+   "ts": 1796726936
+  },
+  "1d4ad2df": {
+   "text": "🎮 راهنمای پیدا کردن سریع ترین وسایل نقلیه بازی GTA 6 | آموزش بازی جی تی ای ۶\n\nاز ماشین و قایق، تا هواپیما و موتور سیکلت!\n\n🔗 منبع: https://vigiato.net/r/gta-6-the-fastest-vehicles-in-leonida-and-where-to-find-them",
+   "item": {
+    "title": "راهنمای پیدا کردن سریع ترین وسایل نقلیه بازی GTA 6 | آموزش بازی جی تی ای ۶",
+    "summary": "از ماشین و قایق، تا هواپیما و موتور سیکلت!",
+    "link": "https://vigiato.net/r/gta-6-the-fastest-vehicles-in-leonida-and-where-to-find-them"
+   },
+   "ts": 1796726937
   }
  }
 }
