@@ -2229,36 +2229,19 @@
   "https://www.zoomg.ir/game-news/421624-vavra-ai-game-development-shift/",
   "https://www.zoomg.ir/game-news/421623-unofficial-steam-client-nintendo-switch-2/",
   "https://vigiato.net/r/ten-games-inspired-by-cinema-that-sometimes-outshone-their-films",
-  "https://vigiato.net/r/avengers-doomsday-surpasses-1-5-billion-worldwide-despite-73"
+  "https://vigiato.net/r/avengers-doomsday-surpasses-1-5-billion-worldwide-despite-73",
+  "https://www.zoomg.ir/game-articles/421641-obsidian-knight-rpg-mobile-game/",
+  "https://www.zoomg.ir/game-news/421649-alien-isolation-free-epic-games/",
+  "https://www.zoomg.ir/game-review/421643-fc-27-ultimate-team-review/",
+  "https://www.zoomg.ir/cinema-news/421648-sunrise-reaping-digital-release/",
+  "https://www.zoomg.ir/cinema-news/421646-cristiano-ronaldo-acting-cinema-plans/",
+  "https://www.zoomg.ir/game-news/421645-two-free-steam-pc-games/",
+  "https://www.zoomg.ir/game-news/421644-warsaw-residents-protest-geralt-street/",
+  "https://www.zoomg.ir/game-news/421642-rockstar-scrapped-gta-miami-project/",
+  "https://www.zoomg.ir/game-news/421640-bethesda-fallout-elder-scrolls-roadmap/",
+  "https://www.zoomg.ir/game-news/421639-kingdom-hearts-4-release-window/"
  ],
  "pending": {
-  "fa1a8f54": {
-   "text": "🎮 آغاز بتای چندنفره غیررسمی GTA 6 با ظرفیت ۵۱۲ کاربر\n\nمادسازها بتای پروژه چندنفره غیررسمی SixM را برای بازی GTA 6 با ظرفیت میزبانی ۵۱۲ بازیکن هم‌زمان منتشر کردند.\n\n🔗 منبع: https://www.zoomg.ir/game-news/421570-unofficial-gta-6-multiplayer/",
-   "item": {
-    "title": "آغاز بتای چندنفره غیررسمی GTA 6 با ظرفیت ۵۱۲ کاربر",
-    "summary": "مادسازها بتای پروژه چندنفره غیررسمی SixM را برای بازی GTA 6 با ظرفیت میزبانی ۵۱۲ بازیکن هم‌زمان منتشر کردند.",
-    "link": "https://www.zoomg.ir/game-news/421570-unofficial-gta-6-multiplayer/"
-   },
-   "ts": 1798219655
-  },
-  "c142823e": {
-   "text": "🎮 نمره‌های فیلم جومانجی ۳ از سایت‌های معتبر دنیا\n\nدر این مطلب نگاهی خواهیم داشت به نمره‌های فیلم جومانجی ۳ از سایت‌های معتبر دنیا.\n\n🔗 منبع: https://www.zoomg.ir/cinema-news/421569-jumanji-open-world-scores/",
-   "item": {
-    "title": "نمره‌های فیلم جومانجی ۳ از سایت‌های معتبر دنیا",
-    "summary": "در این مطلب نگاهی خواهیم داشت به نمره‌های فیلم جومانجی ۳ از سایت‌های معتبر دنیا.",
-    "link": "https://www.zoomg.ir/cinema-news/421569-jumanji-open-world-scores/"
-   },
-   "ts": 1798219657
-  },
-  "679679d3": {
-   "text": "🎮 مدیرعامل سیبر: ریمیک Star Wars KOTOR فراتر از توانایی‌های استودیوی Aspyr بود\n\nمدیرعامل سیبر اینتراکتیو اعلام کرد نسخه بازسازی Star Wars: Knights of the Old Republic گران‌ترین پروژه تاریخ این استودیو به شمار می‌رود.\n\n🔗 منبع: https://www.zoomg.ir/game-news/421568-kotor-remake-development-update-saber/",
-   "item": {
-    "title": "مدیرعامل سیبر: ریمیک Star Wars KOTOR فراتر از توانایی‌های استودیوی Aspyr بود",
-    "summary": "مدیرعامل سیبر اینتراکتیو اعلام کرد نسخه بازسازی Star Wars: Knights of the Old Republic گران‌ترین پروژه تاریخ این استودیو به شمار می‌رود.",
-    "link": "https://www.zoomg.ir/game-news/421568-kotor-remake-development-update-saber/"
-   },
-   "ts": 1798219658
-  },
   "94d711a9": {
    "text": "🎮 مارول از لباس سراسر سفید پانیشر در کمیک جدید رونمایی کرد\n\nمارول در شماره‌ی دوازدهم کمیک پانیشر از لباس نبرد زمستانی و کاملا سفید فرانک کسل با نشان جمجمه‌ی مشکی رونمایی کرد.\n\n🔗 منبع: https://www.zoomg.ir/comic-news/421574-punisher-new-white-costume-debut/",
    "item": {
@@ -3158,6 +3141,96 @@
     "link": "https://vigiato.net/r/avengers-doomsday-surpasses-1-5-billion-worldwide-despite-73"
    },
    "ts": 1798455857
+  },
+  "675658fc": {
+   "text": "🎮 در بازی موبایل Obsidian Knight یک قدم تا پیروزی یا شکست کامل فاصله دارید\n\nبازی موبایل Obsidian Knight RPG اکشنِ نیمه‌خودکار و تاکتیکِ روگ‌لایک را در دنیایی تیره ترکیب می‌کند.\n\n🔗 منبع: https://www.zoomg.ir/game-articles/421641-obsidian-knight-rpg-mobile-game/",
+   "item": {
+    "title": "در بازی موبایل Obsidian Knight یک قدم تا پیروزی یا شکست کامل فاصله دارید",
+    "summary": "بازی موبایل Obsidian Knight RPG اکشنِ نیمه‌خودکار و تاکتیکِ روگ‌لایک را در دنیایی تیره ترکیب می‌کند.",
+    "link": "https://www.zoomg.ir/game-articles/421641-obsidian-knight-rpg-mobile-game/"
+   },
+   "ts": 1798493215
+  },
+  "1625ee6e": {
+   "text": "🎮 فرصت دریافت همیشگی بازی Alien: Isolation بدون پرداخت هزینه\n\nفروشگاه اپیک گیمز نسخه کامپیوتر بازی محبوب Alien: Isolation را به مدت ۲۴ ساعت به شکل کاملا رایگان در دسترس کاربران قرار داد.\n\n🔗 منبع: https://www.zoomg.ir/game-news/421649-alien-isolation-free-epic-games/",
+   "item": {
+    "title": "فرصت دریافت همیشگی بازی Alien: Isolation بدون پرداخت هزینه",
+    "summary": "فروشگاه اپیک گیمز نسخه کامپیوتر بازی محبوب Alien: Isolation را به مدت ۲۴ ساعت به شکل کاملا رایگان در دسترس کاربران قرار داد.",
+    "link": "https://www.zoomg.ir/game-news/421649-alien-isolation-free-epic-games/"
+   },
+   "ts": 1798493216
+  },
+  "527f44ff": {
+   "text": "🎮 نقد و بررسی آلتیمیت تیم FC 27 پس از سه ماه؛ ماشین پولسازی EA\n\nپس از گذشت سه ماه از انتشار FC 27، فرصت خوبی است تا نگاهی به محتوای بخش آلتیمیت تیم آن داشته باشیم.\n\n🔗 منبع: https://www.zoomg.ir/game-review/421643-fc-27-ultimate-team-review/",
+   "item": {
+    "title": "نقد و بررسی آلتیمیت تیم FC 27 پس از سه ماه؛ ماشین پولسازی EA",
+    "summary": "پس از گذشت سه ماه از انتشار FC 27، فرصت خوبی است تا نگاهی به محتوای بخش آلتیمیت تیم آن داشته باشیم.",
+    "link": "https://www.zoomg.ir/game-review/421643-fc-27-ultimate-team-review/"
+   },
+   "ts": 1798493218
+  },
+  "2534db56": {
+   "text": "🎮 نسخه باکیفیت فیلم The Hunger Games: Sunrise on the Reaping منتشر شد\n\nنسخه باکیفیت فیلم The Hunger Games: Sunrise on the Reaping پس از فروش ۵۹۶ میلیون دلاری، رسما منتشر شد.\n\n🔗 منبع: https://www.zoomg.ir/cinema-news/421648-sunrise-reaping-digital-release/",
+   "item": {
+    "title": "نسخه باکیفیت فیلم The Hunger Games: Sunrise on the Reaping منتشر شد",
+    "summary": "نسخه باکیفیت فیلم The Hunger Games: Sunrise on the Reaping پس از فروش ۵۹۶ میلیون دلاری، رسما منتشر شد.",
+    "link": "https://www.zoomg.ir/cinema-news/421648-sunrise-reaping-digital-release/"
+   },
+   "ts": 1798493219
+  },
+  "fc755a79": {
+   "text": "🎮 رونالدو: در آینده بازیگر می‌شوم؛ مرا روی پرده سینما خواهید دید!\n\nکریستیانو رونالدو در مراسم گلوب ساکر ۲۰۲۶ اعلام کرد در آینده بازیگر می‌شود.\n\n🔗 منبع: https://www.zoomg.ir/cinema-news/421646-cristiano-ronaldo-acting-cinema-plans/",
+   "item": {
+    "title": "رونالدو: در آینده بازیگر می‌شوم؛ مرا روی پرده سینما خواهید دید!",
+    "summary": "کریستیانو رونالدو در مراسم گلوب ساکر ۲۰۲۶ اعلام کرد در آینده بازیگر می‌شود.",
+    "link": "https://www.zoomg.ir/cinema-news/421646-cristiano-ronaldo-acting-cinema-plans/"
+   },
+   "ts": 1798493221
+  },
+  "1d7c9e3f": {
+   "text": "🎮 دو بازی پولی در فروشگاه استیم برای همیشه رایگان شدند\n\nدو بازی پولی در فروشگاه استیم برای تمامی کاربران رایگان شدند و افراد می‌توانند بدون پرداخت هزینه آن‌ها را به کتابخانه‌ی خود بیفزایند.\n\n🔗 منبع: https://www.zoomg.ir/game-news/421645-two-free-steam-pc-games/",
+   "item": {
+    "title": "دو بازی پولی در فروشگاه استیم برای همیشه رایگان شدند",
+    "summary": "دو بازی پولی در فروشگاه استیم برای تمامی کاربران رایگان شدند و افراد می‌توانند بدون پرداخت هزینه آن‌ها را به کتابخانه‌ی خود بیفزایند.",
+    "link": "https://www.zoomg.ir/game-news/421645-two-free-steam-pc-games/"
+   },
+   "ts": 1798493223
+  },
+  "24493bae": {
+   "text": "🎮 ساکنان پایتخت لهستان علیه نام‌گذاری خیابان گرالت کارزار اعتراضی راه انداختند\n\nطرح نام‌گذاری خیابانی در ورشو به نام گرالت با اعتراض گسترده ساکنان و آغاز کارزار جمع‌آوری امضا روبه‌رو شد.\n\n🔗 منبع: https://www.zoomg.ir/game-news/421644-warsaw-residents-protest-geralt-street/",
+   "item": {
+    "title": "ساکنان پایتخت لهستان علیه نام‌گذاری خیابان گرالت کارزار اعتراضی راه انداختند",
+    "summary": "طرح نام‌گذاری خیابانی در ورشو به نام گرالت با اعتراض گسترده ساکنان و آغاز کارزار جمع‌آوری امضا روبه‌رو شد.",
+    "link": "https://www.zoomg.ir/game-news/421644-warsaw-residents-protest-geralt-street/"
+   },
+   "ts": 1798493224
+  },
+  "f17c6ec8": {
+   "text": "🎮 راک‌استار ساخت نسخه لغوشده GTA 2.5 در میامی را تأیید کرد\n\nیکی از مدیران فنی پیشین راک‌استار از ساخت نسخه‌ای لغوشده با نام GTA 2.5 در شهر میامی پرده برداشت.\n\n🔗 منبع: https://www.zoomg.ir/game-news/421642-rockstar-scrapped-gta-miami-project/",
+   "item": {
+    "title": "راک‌استار ساخت نسخه لغوشده GTA 2.5 در میامی را تأیید کرد",
+    "summary": "یکی از مدیران فنی پیشین راک‌استار از ساخت نسخه‌ای لغوشده با نام GTA 2.5 در شهر میامی پرده برداشت.",
+    "link": "https://www.zoomg.ir/game-news/421642-rockstar-scrapped-gta-miami-project/"
+   },
+   "ts": 1798493226
+  },
+  "439843f1": {
+   "text": "🎮 بتسدا نقشه راه بازی‌های آینده Fallout و Elder Scrolls را اعلام کرد\n\nبتسدا نقشه راه رسمی پروژه‌های آینده مجموعه‌های محبوب خود شامل نسخه‌های جدید و نسخه‌های بازسازی‌شده را منتشر کرد.\n\n🔗 منبع: https://www.zoomg.ir/game-news/421640-bethesda-fallout-elder-scrolls-roadmap/",
+   "item": {
+    "title": "بتسدا نقشه راه بازی‌های آینده Fallout و Elder Scrolls را اعلام کرد",
+    "summary": "بتسدا نقشه راه رسمی پروژه‌های آینده مجموعه‌های محبوب خود شامل نسخه‌های جدید و نسخه‌های بازسازی‌شده را منتشر کرد.",
+    "link": "https://www.zoomg.ir/game-news/421640-bethesda-fallout-elder-scrolls-roadmap/"
+   },
+   "ts": 1798493227
+  },
+  "46689a84": {
+   "text": "🎮 کارگردان Kingdom Hearts 4 بر زمان عرضه بازی تاکید کرد\n\nبازی Kingdom Hearts 4 پس از سال‌ها انتظار سرانجام اواخر سال ۲۰۲۷ میلادی به بازار عرضه می‌شود.\n\n🔗 منبع: https://www.zoomg.ir/game-news/421639-kingdom-hearts-4-release-window/",
+   "item": {
+    "title": "کارگردان Kingdom Hearts 4 بر زمان عرضه بازی تاکید کرد",
+    "summary": "بازی Kingdom Hearts 4 پس از سال‌ها انتظار سرانجام اواخر سال ۲۰۲۷ میلادی به بازار عرضه می‌شود.",
+    "link": "https://www.zoomg.ir/game-news/421639-kingdom-hearts-4-release-window/"
+   },
+   "ts": 1798493229
   }
  }
 }
