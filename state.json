@@ -2279,7 +2279,13 @@
   "https://vigiato.net/r/tekken-8-development-is-reportedly-winding-down-team-may-move-on-to-its-next-game-soon",
   "https://vigiato.net/r/daredevil-born-again-season-3s-timeline-with-avengers-doomsday-clarified-by-ep",
   "https://vigiato.net/r/silent-hill-the-series-producer-says-its-far-from-over",
-  "https://vigiato.net/r/iran-foreign-board-games-market"
+  "https://vigiato.net/r/iran-foreign-board-games-market",
+  "https://www.zoomg.ir/game-news/421680-russia-bans-4a-games-metro/",
+  "https://www.zoomg.ir/game-articles/421679-rockstar-hired-pr-against-gta/",
+  "https://www.zoomg.ir/cinema-news/421677-mortal-kombat-3-movie-details/",
+  "https://vigiato.net/r/russia-bans-metro-4a-game-studio",
+  "https://vigiato.net/r/gta-ban-iranian-gamers",
+  "https://vigiato.net/r/reza-attaran-jam-jam-movie"
  ],
  "pending": {
   "1430af0f": {
@@ -3154,6 +3160,60 @@
     "link": "https://vigiato.net/r/iran-foreign-board-games-market"
    },
    "ts": 1798590711
+  },
+  "47a90d45": {
+   "text": "🎮 سازنده Metro 2039 در لیست سیاه روسیه؛ مجازات حبس برای تجربه بازی\n\nروسیه استودیوی 4A Games، سازنده‌ی مجموعه‌ی محبوب Metro را در فهرست سازمان‌های نامطلوب قرار داد و همکاری با آن را جرم‌انگاری کرد.\n\n🔗 منبع: https://www.zoomg.ir/game-news/421680-russia-bans-4a-games-metro/",
+   "item": {
+    "title": "سازنده Metro 2039 در لیست سیاه روسیه؛ مجازات حبس برای تجربه بازی",
+    "summary": "روسیه استودیوی 4A Games، سازنده‌ی مجموعه‌ی محبوب Metro را در فهرست سازمان‌های نامطلوب قرار داد و همکاری با آن را جرم‌انگاری کرد.",
+    "link": "https://www.zoomg.ir/game-news/421680-russia-bans-4a-games-metro/"
+   },
+   "ts": 1798614197
+  },
+  "48390aa3": {
+   "text": "🎮 داستان کمپین اعتراضی ساختگی راک‌استار برای تبلیغ بازی GTA 1\n\nیکی از مدیران فنی سابق راک‌استار فاش کرد که استودیو برای افزایش فروش نسخه‌ی نخست Grand Theft Auto، فردی را برای راه‌اندازی کمپین اعتراضی استخدام کرده بود.\n\n🔗 منبع: https://www.zoomg.ir/game-articles/421679-rockstar-hired-pr-against-gta/",
+   "item": {
+    "title": "داستان کمپین اعتراضی ساختگی راک‌استار برای تبلیغ بازی GTA 1",
+    "summary": "یکی از مدیران فنی سابق راک‌استار فاش کرد که استودیو برای افزایش فروش نسخه‌ی نخست Grand Theft Auto، فردی را برای راه‌اندازی کمپین اعتراضی استخدام کرده بود.",
+    "link": "https://www.zoomg.ir/game-articles/421679-rockstar-hired-pr-against-gta/"
+   },
+   "ts": 1798614198
+  },
+  "fb045978": {
+   "text": "🎮 فیلم سوم مورتال کامبت ساخته می‌شود؟\n\nلوئیس تن از آماده شدن فیلم‌نامه قسمت سوم مورتال کامبت و احتمال معرفی شخصیت‌های جدید خبر داد.\n\n🔗 منبع: https://www.zoomg.ir/cinema-news/421677-mortal-kombat-3-movie-details/",
+   "item": {
+    "title": "فیلم سوم مورتال کامبت ساخته می‌شود؟",
+    "summary": "لوئیس تن از آماده شدن فیلم‌نامه قسمت سوم مورتال کامبت و احتمال معرفی شخصیت‌های جدید خبر داد.",
+    "link": "https://www.zoomg.ir/cinema-news/421677-mortal-kombat-3-movie-details/"
+   },
+   "ts": 1798614200
+  },
+  "8bfab1a1": {
+   "text": "🎮 روسیه سازندگان بازی Metro را در لیست سازمان‌های ممنوعه قرار داد\n\nطبق این قانون، عرضه محصولات این استودیو می‌تواند چهار تا شش سال حبس به همراه داشته باشد\n\n🔗 منبع: https://vigiato.net/r/russia-bans-metro-4a-game-studio",
+   "item": {
+    "title": "روسیه سازندگان بازی Metro را در لیست سازمان‌های ممنوعه قرار داد",
+    "summary": "طبق این قانون، عرضه محصولات این استودیو می‌تواند چهار تا شش سال حبس به همراه داشته باشد",
+    "link": "https://vigiato.net/r/russia-bans-metro-4a-game-studio"
+   },
+   "ts": 1798614201
+  },
+  "55d27a12": {
+   "text": "🎮 معاون سابق بنیاد ملی بازی‌های رایانه‌ای: ممنوعیت GTA مانع بازی کردن ایرانی‌ها نمی‌شود\n\n«نمی‌توان بازی‌ها را با ممنوعیت کنار گذاشت»\n\n🔗 منبع: https://vigiato.net/r/gta-ban-iranian-gamers",
+   "item": {
+    "title": "معاون سابق بنیاد ملی بازی‌های رایانه‌ای: ممنوعیت GTA مانع بازی کردن ایرانی‌ها نمی‌شود",
+    "summary": "«نمی‌توان بازی‌ها را با ممنوعیت کنار گذاشت»",
+    "link": "https://vigiato.net/r/gta-ban-iranian-gamers"
+   },
+   "ts": 1798614202
+  },
+  "df0e484e": {
+   "text": "🎮 رضا عطاران بازیگر فیلم کمدی «جام جم» شد\n\nپرکاری رضا عطاران ادامه دارد\n\n🔗 منبع: https://vigiato.net/r/reza-attaran-jam-jam-movie",
+   "item": {
+    "title": "رضا عطاران بازیگر فیلم کمدی «جام جم» شد",
+    "summary": "پرکاری رضا عطاران ادامه دارد",
+    "link": "https://vigiato.net/r/reza-attaran-jam-jam-movie"
+   },
+   "ts": 1798614204
   }
  }
 }
